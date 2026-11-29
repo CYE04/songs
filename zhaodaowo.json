@@ -1,11 +1,14 @@
 {
   "version": "1",
   "created": "YuEn",
-  "createdTime": "2026-03-11 22:04:57",
+  "createdTime": "2026-11-29 15:33:43",
   "id": "zhaodaowo",
   "title": "找到我",
+  "titleEn": "",
   "artist": "约书亚乐团",
-  "sub": "约书亚乐团【父的筵席】(2018) 褚治轩、陈州邦、洪德耀、玺恩 词曲",
+  "sub": "【父的筵席】(2018)（敬拜专辑版）",
+  "lyricist": "褚治轩、陈州邦、洪德耀、玺恩",
+  "composer": "褚治轩、陈州邦、洪德耀、玺恩",
   "origKey": "F",
   "timeSign": "4/4",
   "bpm": 68,
@@ -14,99 +17,41 @@
   "lrc": "https://cecpadua.github.io/resouces/lyrics/zhaodaowo.lrc",
   "youtube": "https://youtu.be/5hkbct1UPK8?si=Hr8buBtevs0hcDsz",
   "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/zhaodaowoF.jpg",
- "sections": [
+  "align": "strict",
+  "sections": [
   {
-    "name": "主歌",
+    "name": "找到我",
     "lines": [
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"Bbmaj7","n":"3,_ 2,_","lyric":"看着","lyric2":"你每"},
-        {"chord":"","n":"3,_ 5,__ ( 5,__ sp 5, )","lyric":"我自己","lyric2":"字每句"},
-        {"chord":"","n":"0 sp | sp","lyric":"{sp}","lyric2":"{sp}"},
-        {"chord":"F/A","n":"3,_ 2,_","lyric":"如此","lyric2":"炼净"},
-        {"chord":"","n":"3,_ 5,__ ( 5,__ sp 5, )","lyric":"的渺小，","lyric2":"我生命，"},
-        {"chord":"","n":"0 sp | sp","lyric":"{sp}{sp}","lyric2":"{sp}{sp}"},
-        {"chord":"Bbmaj7","n":"3,_ 2,__ sp__ 3,__","lyric":"拿把{sp}尺","lyric2":"你气{sp}息、"},
-        {"chord":"","n":"0_ 2,_ sp","lyric":"{sp}在","lyric2":"{sp}你"},
-        {"chord":"","n":"3,_ 5,__ sp__ 5,__","lyric":"生命{sp}中","lyric2":"的声{sp}音"},
-        {"chord":"","n":"sp 0 sp |","lyric":"{sp}","lyric2":"{sp}"}
+        {"chord":"Bbmaj7@@@@@@F/A@@@@@@Bbmaj7@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3,_ 2,_ ! 3,_ 5,__ 5,__ ~ 5, 0 | 3,_ 2,_ ! 3,_ 5,__ 5,__ ~ 5, 0 | 3,_ 2,__ 3,__ ! 0_ 2,_ ! 3,_ 5,__ 5,__ 0 |","lyric":"看着我自己@@如此的渺小，@@拿把尺@在生命中@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"你每字每句@@炼净我生命，@@你气息、@你的声音@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"Dm7","n":"7,_ 1__ ( 7,__ sp 7,·_ )","lyric":"不断地","lyric2":"牵引着"},
-        {"chord":"{sp} {sp}Csus4","n":"( 5,__ sp 5,__ ) 3·_","lyric":"测{sp}{sp}量。","lyric2":"我{sp}{sp}心。"},
-        {"chord":"","n":"sp 0 sp | sp","lyric":"{sp}","lyric2":"{sp}"},
-        {"chord":"Bbmaj7","n":"3,_ 2,_","lyric":"但你","lyric2":"我已"},
-        {"chord":"","n":"3,_ 5,__ ( 5,__ 5,· )","lyric":"对我说,","lyric2":"经决定"},
-        {"chord":"","n":"sp sp","lyric":"{sp}","lyric2":"{sp}"},
-        {"chord":"","n":"2,_ sp sp | sp","lyric":"你","lyric2":"{sp} "},
-        {"chord":"F/A","n":"3,_ 2,_","lyric":"爱我","lyric2":"一生"},
-        {"chord":"","n":"3,_ 7,__ ( 1__ 1 )","lyric":"已足够，","lyric2":"跟随你，"},
-        {"chord":"","n":"sp 0 sp |","lyric":"{sp}","lyric2":"{sp}"}
+        {"chord":"Dm7@@@@Csus4@@Bbmaj7@@@@@@F/A@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"7,_ 1__ 7,__ ~ ! 7,·_ 5,__ ~ ! 5,__ 3·_ 0 | 3,_ 2,_ ! 3,_ 5,__ 5,__ ~ 5,· 2,_ | 3,_ 2,_ ! 3,_ 7,__ 1__ ~ 1 0 |","lyric":"不断地@测@量。@但你对我说，@你爱我已足够，@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"牵引着@我@心。@我已经决定@@一生跟随你，@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"Ab","n":"1_ sp_ 1__ ( 1__ sp 1_ )","lyric":"放{sp}下一","lyric2":"失{sp}去你、"},
-        {"chord":"","n":"2_","lyric":"切","lyric2":"活"},
-        {"chord":"","n":"2_ 1__ ( 1__ sp 1_ )","lyric":"我愿跟","lyric2":"着没有"},
-        {"chord":"","n":"5,_ sp | sp","lyric":"你{sp}","lyric2":"意{sp}"},
-        {"chord":"{sp}C","n":"2 -","lyric":"走。","lyric2":"义。"},
-        {"label":"Chorus"},
-        {"chord":"","n":"0_ ( 1_ 2__ 1__ )","lyric":"{sp} 耶","lyric2":"{sp}"},
-        {"chord":"{sp}{sp}{sp}{sp}Bbmaj7","n":"( 5__ sp || sp 5 ) sp 0","lyric":"稣,","lyric2":"{sp}"},
-        {"chord":"","n":"sp 0_ 3__ 3__","lyric":"{sp}{sp}因你","lyric2":"{sp}"},
-        {"chord":"","lyric":""},
-        {"chord":"","n":"3_ 2__ 1__","lyric":"的宝血","lyric2":"{sp}"},
-        {"chord":"","n":"sp |","lyric":"{sp}","lyric2":"{sp}"}
-      ]},
-      [
-        {"chord":"","lyric":""},
-        {"chord":"F/A","n":"0_ 2__ 1__","lyric":"{sp} 使我"},
-        {"chord":"","n":"2_ 3__ ( 3__ sp 3 )","lyric":"的自由。"},
-        {"chord":"","n":"( 1_ 2__ 1__ ) sp | sp","lyric":"耶"},
-        {"chord":"Bbmaj7","n":"5 -","lyric":"稣，"},
-        {"chord":"","n":"0_ 3__ 3__","lyric":"{sp} 因 你"},
-        {"chord":"","n":"3_ 2__ 1__ sp | sp","lyric":"钉痕的"},
-        {"chord":"Dm7","n":"2_ 1__ ( 2__ 2_ ) 5_","lyric":"双手拯{sp}{sp}救"},
-        {"chord":"C","n":"3","lyric":"我。"},
-        {"chord":"","n":"( 1_ 2__ 1__ ) sp |","lyric":"耶"}
-      ],
-      { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"Bbmaj7","n":"5 - - - sp | sp","lyric":"稣"},
-        {"chord":"Dm7","n":"7_","lyric":"跨"},
-        {"chord":"","n":"6__ ( 6__ 6_ )","lyric":"越了"},
-        {"chord":"C","n":"3_","lyric":"时"},
-        {"chord":"","n":"( 2_ 1_ )","lyric":"空，"},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}{sp}{sp}{sp}Gm7","n":"6,_ 1__ ( 5__ sp | sp 5 )","lyric":"找到我"},
-        {"chord":"{sp}{sp}{sp} {sp}Csus4","n":"6,_ 1__ ( 5__ 5_ )","lyric":"找到我"},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}{sp}{sp}{sp}{sp}{sp}F{sp}{sp}{sp}{sp}{sp}Fine","n":"3_ 2_ 1__ ( 1__ sp | sp 1 ) - - - sp ||","lyric":"在你怀中"}
+        {"chord":"Ab@@@@@@@@@C@@@@@@Bbmaj7@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"1_ 1__ 1__ ~ ! 1_ 2_ ! 2_ 1__ 1__ ~ ! 1_ 5,_ | 2 - 0_ ( 1_ ! 2__ 1__ ) 5__ ~ || 5 0 0_ 3__ 3__ ! 3_ 2__ 1__ |","lyric":"放下一@切我愿跟@你走。@@耶@@稣，@@@因你的宝血 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"失去你，@活着没有@意义。@@@@@@@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"label":"Bridge","dx":75},
-        {"chord":"{sp}{sp}{sp}Dm7","n":"|: sp 0_ sp_ ( 5__ sp 5__ ) sp","lyric":"{sp} {sp}过","lyric2":"{sp} {sp}如 今"},
-        {"chord":"","n":"5_ sp_ 5__ sp__ ( 5__ sp 5_ ) sp_","lyric":"去{sp} 不{sp}再","lyric2":"活{sp} 着{sp}不"},
-        {"chord":"","n":"3_ sp_","lyric":"束","lyric2":"再"},
-        {"chord":"","n":"2_ sp_ 1_ sp | sp","lyric":"缚{sp}我，","lyric2":"是{sp}我，"},
-        {"chord":"Bb","n":"0_ 5_","lyric":"{sp} 你","lyric2":"{sp} 基"},
-        {"chord":"","n":"5_ sp_ 5__ sp__ ( 6__ sp 6_ )","lyric":"的{sp}盼{sp}望","lyric2":"督{sp}在{sp}我"},
-        {"chord":"","n":"3_ sp 2_ sp_ 1_ sp | sp","lyric":"赋{sp}予{sp}我，","lyric2":"里{sp}面{sp}活，"}
+        {"chord":"F/A@@@@@@@@@Bbmaj7@@@@@@@Dm7@@@@C@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"0_ 2__ 1__ ! 2_ 3__ 3__ ~ 3 ( 1_ 2__ 1__ ) | 5 - 0_ 3__ 3__ ! 3_ 2__ 1__ | 2_ 1__ 2__ ~ ! 2_ 5_ 3 ( 1_ 2__ 1__ ) |","lyric":"@使我得自由。@耶@@稣，@@因你钉痕的双手拯@救我。耶@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"F","n":"( 1__ sp__ 2__ 3__ 5__ ) sp","lyric":"Oh","lyric2":"Oh"},
-        {"chord":"","n":"0_ 1__ sp__ 2__","lyric":"{sp}生{sp}命","lyric2":"{sp}你{sp}是"},
-        {"chord":"","n":"2__ 5·_","lyric":"能力","lyric2":"我的"},
-        {"chord":"","lyric":""},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}{sp}{sp}{sp}C/E","n":"3_ ( 3__ 2__ ) ( sp | sp 2 ) - - - [v1 ]v sp","lyric":"涌流。","lyric2":"所有。"},
-        {"chord":"","n":":| sp","lyric":"{sp}","lyric2":"{sp}"},
-        {"chord":"C","n":"[v2 ( 2 ) sp - sp 0_","lyric":"{sp}","lyric2":"{sp}"},
-        {"label":"To Chorus","style":"jump","dx":15},
-        {"chord":"","n":"( 1_ sp 2__ 1__ )","lyric":"耶","lyric2":"{sp}"},
-        {"chord":"","n":"( 5_ sp sp || ) ]v","lyric":"稣","lyric2":"{sp}"}
+        {"chord":"Bbmaj7@@@Dm7@@@@C@@@@Gm7@@@Csus4@@@@F@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5 - - - | 7_ 6__ 6__ ~ ! 6_ 3_ ! ( 2_ 1_ ) ! 6,_ 1__ 5__ ~ | 5 6,_ 1__ 5__ ~ ! 5_ 3_ ! 2_ 1__ 1__ ~ | 1 - - - ||/","lyric":"稣，@@@跨越了@时空，@找到我，@找到我，@在你怀中。@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Dm7@@@@@@@@@Bb@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|: 0_ 5__ ~ 5__ ! 5_ 5__ 5__ ~ ! 5_ 3_ ! 2_ 1_ | 0_ 5_ ! 5_ 5__ 6__ ~ ! 6_ 3_ ! 2_ 1_ |","lyric":"@过@去不再@束缚我，@你的盼望@赋予我， @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"@如今活着不@再是我，@基督在我@里面活， @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"F@@@@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @","n":"( 1__ 2__ 3__ 5__ ) ! 0_ 1__ 2__ ! 2__ 5·_ ! 3_ ( 3__ ([ 2__ ) |","lyric":"Oh@@@@生命能力涌流。@ @ @ @ @ @ @ @ @ @ @ @","lyric2":"Oh@@@@你是我的所有。@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"chord":"C/E@@@ @ @ @","n":"[v1 2 ]) - - - :| ]v","lyric":"@@@@ @ @ @"},
+        {"chord":"C@@@@@@ @ @ @ @ @ @","n":"[v2 2 ]) - 0_ ( 1_ ! 2__ 1__ ) ([ 5_ || ]v","lyric":"@@@耶@@稣 @ @ @ @ @ @"}
       ]}
     ]
   }
+],
+  "sectionLabels": [
+  {"label":"Bridge","sec":0,"line":5,"x":0.1057,"dy":0},
+  {"label":"Fine","style":"jump","sec":0,"line":4,"x":0.9113,"dy":77},
+  {"label":"To Chorus","style":"jump","sec":0,"line":6,"x":0.8729,"dy":1},
+  {"label":"Chorus","sec":0,"line":2,"x":0.5627,"dy":-1}
 ]
 }
