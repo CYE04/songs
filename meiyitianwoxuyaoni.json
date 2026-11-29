@@ -1,11 +1,14 @@
 {
   "version": "1",
   "created": "YuEn",
-  "createdTime": "2026-07-11 12:36:36",
+  "createdTime": "2026-11-29 14:51:24",
   "id": "meiyitianwoxuyaoni",
   "title": "每一天我需要你",
+  "titleEn": "",
   "artist": "赞美之泉",
   "sub": "赞美之泉【我要看见】(2016) (启2:4，来4:16) 曾祥怡词曲",
+  "lyricist": "曾祥怡",
+  "composer": "曾祥怡",
   "origKey": "C",
   "timeSign": "4/4",
   "bpm": 66,
@@ -14,96 +17,33 @@
   "lrc": "https://cecpadua.github.io/resouces/lyrics/meiyitianwoxuyaoni.lrc",
   "youtube": "https://youtu.be/IBeDhW5uET0?si=AqrgSGpprEv5TUwS",
   "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/meiyitianwoxuyaoniC.jpg",
-   "sections": [
+  "align": "strict",
+  "sections": [
   {
     "name": "每一天我需要你",
     "lines": [
       { "b": true, "line": [
-        {"chord":"C{sp}{sp}{sp}G/B","n":"3' - 2' - |","lyric":""},
-        {"chord":"Am {sp}{sp}{sp}{sp}{sp}{sp}{sp}{sp} F","n":"1' - 1'_ 2'_ 3'_ 4'_ | ~ ( 4' - 4'_ ) 6_","lyric":""},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}{sp}{sp}G","n":"7_ 1'_ | 2' - - - |","lyric":""},
-        {"chord":"C{sp}{sp}G/E","n":"5' - 4' - |","lyric":""},
-        {"chord":"Am","n":"3' - 1'_ 2'_","lyric":""},
-        {"chord":"{sp}{sp}{sp}{sp}F{sp}{sp}{sp}{sp}{sp}{sp}G","n":"3'_ ( 4'_ | 4' ) - - 1' | 7 - - - |","lyric":""}
+        {"chord":"C@G/B@Am@@@@@F@@@@@G@@@C@G/B@Am@@@@@F@@@G@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3' - 2' - | 1' - 1'_ 2'_ ! 3'_ 4'_ ~ | 4' - ~2 4'_ 6_ ! 7_ 1'_ | 2' - - - | 5' - 4' - | 3' - 1'_ 2'_ ! 3'_ 4'_ ~ | 4' - - 1' | 7 - - - |","lyric":"@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"C","n":"0_ 5_","lyric":"{sp}让"},
-        {"chord":"","n":"5_ 4__ ( 4__ sp 4_ ) 3_","lyric":"我坦然 {sp} 无"},
-        {"chord":"G/B","n":"2_ 1_ sp | sp","lyric":"惧来"},
-        {"chord":"Am","n":"2_ 2_","lyric":"到施"},
-        {"chord":"","n":"2__ 3·_","lyric":"恩座"},
-        {"chord":"","n":"1 - sp | sp","lyric":"前，"},
-        {"chord":"F","n":"0_ 6_","lyric":"{sp}用"},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}{sp}{sp}Dm","n":"6_ 5__ ( 5__ sp 5_ ) 4_","lyric":"心灵诚 {sp} 实"},
-        {"chord":"","n":"3_ 4_ sp |","lyric":"寻求"},
-        {"chord":"G","n":"2 - sp - sp - sp |","lyric":"祢。"}
+        {"chord":"C@@@@@@G/B@Am@@@@@F@@@@Dm@@@G@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"0_ 5_ ! 5_ 4__ 4__ ~ ! 4_ 3_ ! 2_ 1_ | 2_ 2_ ! 2__ 3·_ 1 - | 0_ 6_ ! 6_ 5__ 5__ ~ ! 5_ 4_ ! 3_ 4_ | 2 - - - |","lyric":"@让我坦然@无惧来到施恩座前，@@用心灵诚@实寻求你。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"C","n":"0_ 5_","lyric":"{sp}亲"},
-        {"chord":"","n":"5_ 4__ ( 4__ sp 4_ ) 3_","lyric":"爱的天 {sp} 父"},
-        {"chord":"G/B","n":"2_ 1_ sp | sp","lyric":"我何"},
-        {"chord":"Am","n":"2_ 2_","lyric":"等地"},
-        {"chord":"","n":"2__ 3·_","lyric":"需要"},
-        {"chord":"","n":"1","lyric":"祢，"},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}{sp}{sp}{sp}{sp}{sp}Dm","n":"1__ 2__ 3__ ( 4__ sp | sp 4_ ) 4__ sp__ ( 4__ sp 4__ ) 3·_","lyric":"需要更多 {sp} {sp} 祢{sp}的 {sp} 同"},
-        {"chord":"F/G","n":"2·_ sp_ 2__","lyric":"在，在"},
-        {"chord":"","n":"1_ sp_ 7,_ sp |","lyric":"我{sp}生"}
+        {"chord":"C@@@@@@G/B@Am@@@@@@@@Dm@@@@F/G@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"0_ 5_ ! 5_ 4__ 4__ ~ ! 4_ 3_ ! 2_ 1_ | 2_ 2_ ! 2__ 3·_ 1 1__ 2__ 3__ 4__ ~ | 4_ 4__ 4__ ~ ! 4__ 3·_ ! 2·_ 2__ ! 1_ 7,_ |","lyric":"@亲爱的天@父我何等地需要你，需要更多@你的@同在，在我生 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"C","n":"1 - - - sp || sp","lyric":"命。"},
-        {"label":"Pre-Chorus","dx":-10,"dy":21},
-        {"chord":"C{sp}{sp}{sp}G/B","n":"3 - 2 - sp | sp","lyric":"每 {sp}一"},
-        {"chord":"Am","n":"1 -","lyric":"天，"},
-        {"chord":"C/G","n":"1_ 2_","lyric":"我需"},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}{sp}{sp}F","n":"3_ ( 4_ sp | sp 4· )","lyric":"要祢，"},
-        {"chord":"","n":"3_","lyric":"祢"},
-        {"chord":"G","n":"2_ 2__ ( 5__ sp 5_ ) 4_ sp | sp","lyric":"话语如 {sp} 甘"},
-        {"chord":"C{sp}{sp}{sp}{sp}{sp}{sp}F/G{sp}{sp}G","n":"3 sp - sp - sp -","lyric":"霖。"},
-        {"chord":"","n":"|","lyric":"{sp}"}
+        {"chord":"C@@@C@G/B@Am@C/G@@@F@G@@@@C@F/G G @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"1 - - - || 3 - 2 - | 1 - 1_ 2_ ! 3_ 4_ ~ | 4· 3_ ! 2_ 2__ 5__ ~ ! 5_ 4_ | 3 - - - |","lyric":"命。@@@每@一@天，@我需要你，@你话语如@甘霖。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"},
+        {"label":"Pre-Chorus","dx":121}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"C{sp}{sp}{sp}G/B","n":"3 - 2 - sp | sp","lyric":"每{sp}时"},
-        {"chord":"Am","n":"1 -","lyric":"刻，"},
-        {"chord":"C/G","n":"1_ 2_","lyric":"我需"},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}{sp}{sp}F","n":"3_ ( 4_ sp | sp 4· )","lyric":"要祢"},
-        {"chord":"","n":"3_","lyric":"圣"},
-        {"chord":"G","n":"2_ 2__ ( 1__ sp 2_ ) 7,_ sp | sp","lyric":"灵如雨{sp}{sp}降"},
-        {"chord":"C{sp}{sp}{sp}{sp}{sp}F/G","n":"1 - - - sp ||","lyric":"临。"},
-        {"label":"Chorus","dx":-4,"dy":9},
-        {"chord":"C{sp}{sp}{sp}G/B","n":"( 5 - 5_ ) 5_","lyric":"这{sp} {sp}是"},
-        {"chord":"","n":"{3 5_ 6_ 7_ } sp |","lyric":"我的祷"}
+        {"chord":"C@G/B@Am@C/G@@@F@G@@@@C@@F/G C@G/B@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 - 2 - | 1 - 1_ 2_ ! 3_ 4_ ~ | 4· 3_ ! 2_ 2__ 1__ ~ ! 1_ 7,_ | 1 - - - || 5 - ~2 5_ 5_ ! {3 5_ 6_ 7_ } |","lyric":"每@时@刻，@我需要你@圣灵如雨@降临。@@@这@@是我的祷 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"},
+        {"label":"Chorus","dx":572,"dy":-1}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"Am{sp}{sp}C/G","n":"( 1' - 1'_ ) 1_","lyric":"告，{sp}愿"},
-        {"chord":"","n":"1'_ 7_ sp | sp","lyric":"我生"},
-        {"chord":"F","n":"6","lyric":"命"},
-        {"chord":"","n":"( 6·_ sp_ 5__ )","lyric":"单"},
-        {"chord":"C/E","n":"5","lyric":"单"},
-        {"chord":"","n":"4_ 3_ sp | sp","lyric":"归荣"},
-        {"chord":"Dm","n":"5·_ sp_ 5__","lyric":"耀{sp}给"},
-        {"chord":"","n":"4_ sp_ 3_","lyric":"祢，耶"},
-        {"chord":"G","n":"2 - sp | sp","lyric":"稣。"},
-        {"chord":"C{sp}{sp}{sp}{sp}{sp}{sp}G/B","n":"( 5 sp - sp 5_ ) 5_","lyric":"这{sp}{sp}{sp} {sp}是"},
-        {"chord":"","n":"{3 5_ 6_ 7_ } sp |","lyric":"我的祷"}
+        {"chord":"Am@C/G@@@F@@C/E@@Dm@@@G@C@G/B@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"1' - ~2 1'_ 1_ ! 1'_ 7_ | 6 ( 6·_ 5__ ) 5 4_ 3_ | 5·_ 5__ ! 4_ 3_ 2 - | 5 - ~2 5_ 5_ ! {3 5_ 6_ 7_ } |","lyric":"告，@@愿我生命单@单归荣耀给你，耶稣。@这@@是我的呼 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"Am{sp}{sp}C/G","n":"( 1' - 1'_ ) 1_","lyric":"求，{sp}每"},
-        {"chord":"","n":"1'_ 7_ sp | sp","lyric":"天都"},
-        {"chord":"F","n":"6","lyric":"更"},
-        {"chord":"","n":"( 6·_ sp_ 5__ )","lyric":"爱"},
-        {"chord":"C/E","n":"5","lyric":"祢,"},
-        {"chord":"","n":"4_ 3_ sp | sp","lyric":"永不"},
-        {"chord":"Dm","n":"5·_ sp_ 5__","lyric":"失{sp}去"},
-        {"chord":"","n":"4_ 3_","lyric":"起初"},
-        {"chord":"G","n":"2 -","lyric":"爱"},
-        {"chord":"","n":"3_ 2_ sp | sp","lyric":"祢的"},
-        {"chord":"C","n":"1 sp - sp - sp - sp ||/","lyric":"心。"}
+        {"chord":"Am@C/G@@@F@@C/E@@Dm@@@G@@C@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"1' - ~2 1'_ 1_ ! 1'_ 7_ | 6 ( 6·_ 5__ ) 5 4_ 3_ | 5·_ 5__ ! 4_ 3_ 2 3_ 2_ | 1 - - - ||/","lyric":"求，@@每天都更爱@你，永不失去起初爱你的心。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]}
     ]
   }
