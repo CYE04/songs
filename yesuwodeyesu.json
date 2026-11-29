@@ -1,11 +1,14 @@
 {
   "version": "1",
   "created": "YuEn",
-  "createdTime": "2026-03-18 19:33:28",
+  "createdTime": "2026-11-29 15:22:59",
   "id": "yesuwodeyesu",
   "title": "耶稣，我的耶稣",
+  "titleEn": "",
   "artist": "赞美之泉",
-  "sub": "赞美之泉【展开清晨的翅膀】(2002)游智婷 词曲",
+  "sub": "【展开清晨的翅膀】(2002)游智婷 词曲",
+  "lyricist": "游智婷",
+  "composer": "游智婷",
   "origKey": "D",
   "timeSign": "4/4",
   "bpm": 60,
@@ -14,91 +17,33 @@
   "lrc": "https://cecpadua.github.io/resouces/lyrics/yesuwodeyesu.lrc",
   "youtube": "https://youtu.be/VG8nE8Ttyrk?si=jymuPW2jzoSFtDaT",
   "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/yesuwodeyesuD.jpg",
- "sections": [
+  "align": "strict",
+  "sections": [
   {
-    "name": "前奏",
-    "lines": [
-      [
-        {"chord":"","lyric":""},
-        {"chord":"D","n":"5 sp - sp 1","lyric":""},
-        {"chord":"(D/E)","n":"( 3_ 4_ ) sp | sp","lyric":""},
-        {"chord":"F#m","n":"5 sp - sp","lyric":""},
-        {"chord":"Bm","n":"1· sp 1_ sp | sp","lyric":""},
-        {"chord":"Em7","n":"4_ 3 sp 1_","lyric":""},
-        {"chord":"A7","n":"1 sp ( 3_ 2__ 1__ ) sp | sp","lyric":""},
-        {"chord":"D","n":"1 sp - sp - sp - sp ||","lyric":""}
-      ]
-    ]
-  },
-  {
-    "name": "主歌",
+    "name": "耶稣，我的耶稣",
     "lines": [
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"","n":"||","lyric":"{sp}"},
-        {"chord":"D","n":"5_ sp_ 5__ sp__ ( 5__ sp 5_ ) sp_ 5__ sp__ 5__ sp","lyric":"我{sp}的{sp}神，{sp} 我{sp}要"},
-        {"chord":"A/C#","n":"5_ sp_ 4_ sp","lyric":"永{sp}远"},
-        {"chord":"","n":"3_ sp_ 2_ sp | sp","lyric":"在{sp}你"},
-        {"chord":"Bm","n":"2_ sp_ 1__ ( 1__ sp 1 )","lyric":"的{sp}怀里，"},
-        {"chord":"{sp}{sp}{sp} D/A","n":"sp sp - sp sp - sp sp |","lyric":"{sp}"}
+        {"chord":"D@@(D/E)@F#m@Bm@Em7@@A7@@@D@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5 - 1 ( 3_ 4_ ) | 5 - 1· 1_ | 4_ 3 1_ 1 ( 3_ 2__ 1__ ) | 1 - - - ||","lyric":"@@@@@@@@@@@@@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"D/G或G","n":"5_ sp_ 5__ sp__ ( 5__ sp 5_ ) sp_ 5__ sp__ 5__ sp","lyric":"爱{sp}慕{sp}你，{sp} 屈{sp}膝"},
-        {"chord":"","lyric":""},
-        {"chord":"D/F#","n":"5_ sp_ 3_ sp","lyric":"在{sp}你"},
-        {"chord":"","n":"2_ sp_ 1_ sp | sp","lyric":"面{sp}前"},
-        {"chord":"Em7","n":"4_ sp_ 3_ sp","lyric":"单{sp}单"},
-        {"chord":"","n":"2_ sp_ 1_ sp","lyric":"敬{sp}拜"},
-        {"chord":"A","n":"2· sp","lyric":"你 。"},
-        {"chord":"","n":"0__ sp__ 1__ sp |","lyric":"{sp}{sp}我"}
+        {"chord":"D@@@@@A/C#@@@Bm@@@D/A@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|| 5_ 5__ 5__ ~ ! 5_ 5__ 5__ ! 5_ 4_ ! 3_ 2_ | 2_ 1__ 1__ ~ 1 - - |","lyric":"我的神，@我要永远在你的怀里，@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"G","n":"1_ sp ( 6 5_ )","lyric":"渴{sp}慕"},
-        {"chord":"D/F#","n":"5· sp","lyric":"你"},
-        {"chord":"","n":"3_ sp | sp","lyric":"我"},
-        {"chord":"F#","n":"3 sp ( 2·_ 1__ )","lyric":"敬{sp}拜"},
-        {"chord":"Bm","n":"1","lyric":"你，"},
-        {"chord":"","n":"3_ 2_ sp | sp","lyric":"我的"},
-        {"chord":"Em7","n":"1·","lyric":"主，"},
-        {"chord":"","n":"1_","lyric":"我"},
-        {"chord":"A7","n":"1_ 7,_","lyric":"深爱"},
-        {"chord":"","n":"7,__ ( 2_ 1__ ) sp | sp","lyric":"的唯"},
-        {"chord":"D","n":"1 - - - sp |","lyric":"一。"}
-      ]}
-    ]
-  },
-  {
-    "name": "副歌",
-    "lines": [
-      { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"D","n":"5 -","lyric":"耶"},
-        {"chord":"","n":"1","lyric":"稣,"},
-        {"chord":"(D/E)","n":"( 3_ sp_ 4_ ) sp | sp","lyric":"哦"},
-        {"chord":"F#m7","n":"5 -","lyric":"耶"},
-        {"chord":"Bm7","n":"1· sp","lyric":"稣，"},
-        {"chord":"","n":"1_ sp | sp","lyric":"我"},
-        {"chord":"Em7","n":"4 sp 3","lyric":"灵{sp}最"},
-        {"chord":"E7","n":"2 sp sp","lyric":"深"},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}{sp}{sp}A7","n":"1_ 3_ sp | sp ~ 3_ 2_ ~ sp 2 sp - sp - sp |","lyric":"渴慕。"}
+        {"chord":"D/G或G@@@@@D/F#@@@Em7@@@A@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5_ 5__ 5__ ~ ! 5_ 5__ 5__ ! 5_ 3_ ! 2_ 1_ | 4_ 3_ ! 2_ 1_ 2· 0__ 1__ |","lyric":"爱慕你，@屈膝在你面前单单敬拜你。@我 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","lyric":""},
-        {"chord":"D","n":"5 -","lyric":"耶"},
-        {"chord":"","n":"1","lyric":"稣,"},
-        {"chord":"(D/E)","n":"( 3_ 4_ ) sp | sp","lyric":"哦"},
-        {"chord":"F#m7","n":"5 -","lyric":"耶"},
-        {"chord":"Bm7","n":"1· sp","lyric":"稣，"},
-        {"chord":"","n":"1_ sp | sp","lyric":"你"},
-        {"chord":"Em7","n":"4 sp 3 sp","lyric":"医{sp}治"},
-        {"chord":"","n":"1_","lyric":"我"},
-        {"chord":"A7","n":"1","lyric":"心"},
-        {"chord":"","n":"( 3_ sp_ 2__ 1__ ) sp | sp","lyric":"深"},
-        {"chord":"D","n":"1 - sp - sp - sp ||","lyric":"{sp}"}
+        {"chord":"G@@D/F#@F#@@Bm@@Em7@A7@@@@D@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"1_ ( 6 5_ ) 5· 3_ | 3 ( 2·_ 1__ ) 1 3_ 2_ | 1· 1_ ! 1_ 7,_ ! 7,__ ( 2_ 1__ ) | 1 - - - ||","lyric":"渴慕@你，我敬拜@你，我的主，我深爱的唯@一。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"D,E@@(D/E),(E/F#)@F#m7,G#m7@Bm7,C#m7@Em7,F#m7@E7,F#7@@A7,B7@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|| 5 - 1 ( 3_ 4_ ) | 5 - 1· 1_ | 4 3 2 1_ ( 3_ ~ | 3_ 2_ ~ 2 ) - - |","lyric":"耶@稣，哦@耶@稣，我灵最深渴慕。@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"D,E@@(D/E),(E/F#)@F#m7,G#m7@Bm7,C#m7@Em7,F#m7@@A7,B7@@@D,E@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5 - 1 ( 3_ 4_ ) | 5 - 1· 1_ | 4_ 3 1_ 1 ( 3_ 2__ 1__ ) | 1 - - - ||/","lyric":"耶@稣，哦@耶@稣，你医治我心深@@处。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]}
     ]
   }
+],
+  "sectionLabels": [
+  {"label":"Chorus","sec":0,"line":4,"x":0.0416,"dy":42}
 ]
 }

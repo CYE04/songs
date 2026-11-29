@@ -1,11 +1,14 @@
 {
   "version": "1",
   "created": "YuEn",
-  "createdTime": "2026-04-21 19:22:25",
+  "createdTime": "2026-11-29 01:37:59",
   "id": "woyaoquanxinzanmei",
   "title": "我要全心赞美",
+  "titleEn": "My Heart Will Praise You, Lord",
   "artist": "赞美之泉",
   "sub": "赞美之泉【爱可以再更多一点点】  （诗84:10,118:15;来13:15;腓4:6）曾祥怡词曲",
+  "lyricist": "曾祥怡",
+  "composer": "曾祥怡",
   "origKey": "F",
   "timeSign": "4/4",
   "bpm": 150,
@@ -14,112 +17,33 @@
   "lrc": "https://cecpadua.github.io/resouces/lyrics/woyaoquanxinzanmei.lrc",
   "youtube": "https://youtu.be/Bs-pQZ9b0OU?si=0OhU6RLGhQdnBkyF",
   "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/woyaoquanxinzanmeiF.jpg",
+  "align": "strict",
   "sections": [
-  {
-    "name": "我要全心赞美",
-    "lines": [
-      [
-        {"chord":"","n":"|:","lyric":""},
-        {"chord":"F","n":"5, sp 1_ ( 7,_ sp 7,_ ) sp 1· sp | sp","lyric":""},
-        {"chord":"F/A","n":"2 sp 1_ ( 7,_ sp 7,_ ) sp 1· sp | sp","lyric":""},
-        {"chord":"Bb","n":"4 sp 4 sp 0_ sp 4· sp | sp","lyric":""},
-        {"chord":"Bb","n":"5_ 5_ sp 5_ ( 5_ sp sp 5 ) sp sp :|","lyric":""}
-      ],
-      [
-        {"chord":"F","n":"5,","lyric":"全"},
-        {"chord":"","n":"1_ ( 7,_ sp 7,_ )","lyric":"心感"},
-        {"chord":"","n":"1· sp | sp","lyric":"谢，"},
-        {"chord":"F/A","n":"2","lyric":"全"},
-        {"chord":"","n":"1_ ( 7,_ sp 7,_ )","lyric":"心赞"},
-        {"chord":"","n":"1","lyric":"美，"},
-        {"chord":"","n":"2_ sp | sp","lyric":"进"},
-        {"chord":"Bbmaj7","n":"3 - 6,","lyric":"入ㅤ祢"},
-        {"chord":"","n":"6_ ( 6_ sp | sp 6, ) - - - sp | sp","lyric":"的院；"},
-        {"chord":"Gm","n":"6,","lyric":"全"},
-        {"chord":"","n":"2_ ( 2_ sp 2_ )","lyric":"心颂"},
-        {"chord":"","n":"2· sp |","lyric":"赞，"}
-      ],
-      [
-        {"chord":"Gm/F","n":"3","lyric":"献"},
-        {"chord":"","n":"2_ ( 2_ sp 2_ )","lyric":"上为"},
-        {"chord":"","n":"2· sp | sp","lyric":"祭，"},
-        {"chord":"Bb/C","n":"1 7,","lyric":"是嘴"},
-        {"chord":"","n":"1_ 7,_","lyric":"唇的"},
-        {"chord":"ㅤㅤㅤㅤㅤㅤC7","n":"6,_ ( 5,_ sp | sp 5, ) - - - sp | sp","lyric":"果子。"},
-        {"chord":"F","n":"5,","lyric":"在"},
-        {"chord":"","n":"1_ ( 7,_ sp 7,_ )","lyric":"祢里"},
-        {"chord":"","n":"1· sp | sp","lyric":"面"},
-        {"chord":"","n":"2","lyric":"一"},
-        {"chord":"","n":"1_ ( 7,_ sp 7,_ )","lyric":"无挂"},
-        {"chord":"","n":"1· sp |","lyric":"虑，"}
-      ],
-      [
-        {"chord":"Bbmaj7","n":"3 - 6,","lyric":"喜ㅤ乐"},
-        {"chord":"","n":"6,_ ( 6,_ sp | sp 6, ) sp - sp - sp - sp |","lyric":"满溢。"},
-        {"chord":"Gm","n":"6,","lyric":"常"},
-        {"chord":"","n":"2_ ( 2_ sp 2_ )","lyric":"常感"},
-        {"chord":"","n":"2· sp | sp","lyric":"谢，"},
-        {"chord":"Gm/F","n":"3","lyric":"不"},
-        {"chord":"","n":"2_ ( 2_ sp 2_ )","lyric":"住祷"},
-        {"chord":"","n":"2· sp | sp","lyric":"告"},
-        {"chord":"Bb/C","n":"1 7,","lyric":"盼望"},
-        {"chord":"","n":"7,_ 1","lyric":"在淤"},
-        {"chord":"C7","n":"2_ sp |","lyric":"祢。"}
-      ],
-      [
-        {"chord":"","n":"0","lyric":"ㅤ"},
-        {"chord":"","n":"5","lyric":"我"},
-        {"chord":"","n":"5","lyric":"要"},
-        {"chord":"","n":"1 sp | sp","lyric":"全"},
-        {"chord":"F","n":"2 sp - sp","lyric":"心"},
-        {"chord":"","n":"1·","lyric":"赞"},
-        {"chord":"","n":"3_ sp | sp","lyric":"美，"},
-        {"chord":"","n":"0 sp","lyric":"ㅤ"},
-        {"chord":"","n":"5","lyric":"跳"},
-        {"chord":"","n":"5","lyric":"舞"},
-        {"chord":"","n":"1 sp | sp","lyric":"颂"},
-        {"chord":"C/E","n":"2 sp - sp","lyric":"扬"},
-        {"chord":"A/C#","n":"3·","lyric":"祢"},
-        {"chord":"Dm","n":"( 1_ sp | sp 1 ) sp - sp","lyric":"名，"},
-        {"chord":"","n":"0","lyric":"ㅤ"},
-        {"chord":"","n":"1 sp |","lyric":"在"}
-      ],
-      [
-        {"chord":"Bb","n":"4","lyric":"祢"},
-        {"chord":"","n":"3_ ( 4_ sp 4 )","lyric":"殿中"},
-        {"chord":"","n":"5 sp | sp","lyric":"一"},
-        {"chord":"Gm","n":"6","lyric":"日"},
-        {"chord":"","n":"1","lyric":"胜"},
-        {"chord":"","n":"7,","lyric":"过"},
-        {"chord":"","n":"1 sp | sp","lyric":"在"},
-        {"chord":"Bb/C","n":"3 sp - sp","lyric":"世"},
-        {"chord":"","n":"3_","lyric":"上"},
-        {"chord":"","n":"4","lyric":"千"},
-        {"chord":"C7","n":"2_ sp | sp","lyric":"日。"},
-        {"chord":"","n":"0","lyric":"ㅤ"},
-        {"chord":"","n":"5","lyric":"我"},
-        {"chord":"","n":"5","lyric":"要"},
-        {"chord":"","n":"1 sp | sp","lyric":"全"},
-        {"chord":"F","n":"2 sp - sp","lyric":"心"},
-        {"chord":"","n":"1·","lyric":"赞"},
-        {"chord":"","n":"3_ sp |","lyric":"美，"}
-      ],
-      [
-        {"chord":"","n":"0 5 5 1 sp |","lyric":"ㅤ赞美还"},
-        {"chord":"C/E","n":"2","lyric":"要"},
-        {"chord":"ㅤㅤㅤㅤA/C#","n":"2_ ( 2_ sp 2_ )","lyric":"赞美"},
-        {"chord":"","n":"3","lyric":"不"},
-        {"chord":"Dm","n":"( 1_ sp | 1 ) -","lyric":"停"},
-        {"chord":"","n":"0","lyric":"ㅤ"},
-        {"chord":"","n":"1 sp |","lyric":"义"},
-        {"chord":"Gm","n":"4","lyric":"人"},
-        {"chord":"","n":"3_ ( 4_ sp 4 )","lyric":"棚里"},
-        {"chord":"","n":"5 sp |","lyric":"欢"},
-        {"chord":"Bb/C","n":"6 1","lyric":"呼声"},
-        {"chord":"","n":"7,_ 2","lyric":"永不"},
-        {"chord":"ㅤㅤㅤㅤㅤF","n":"( 1_ sp | sp 1 ) - - - sp ||","lyric":"息。"}
+    {
+      "name": "我要全心赞美",
+      "lines": [
+        { "b": true, "line": [
+          {"chord":"F@@@@F/A@@@@Bb@@@Bb@@@@@","n":"|: 5, 1_ 7,_ ~ ! 7,_ 1· | 2 1_ 7,_ ~ ! 7,_ 1· | 4/1 4/1 0_ 4·/1· | 5/1_ 5/1_ ! 5/1_ 5/1_ ~ 5/1 - :|","lyric":"@@@@@@@@@@@@@@@@@@@@"}
+        ]},
+        { "b": true, "line": [
+          {"chord":"F@@@@F/A@@@@@Bbmaj7@@@@@@@@Gm@@@@","n":"5, 1_ 7,_ ~ ! 7,_ 1· | 2 1_ 7,_ ~ ! 7,_ 1 2_ | 3 - 6, b6,_ =6,_ ~ | 6, - - - | 6, 2_ b2_ ~ ! 2_ =2· |","lyric":"全心感@谢，全心赞@美，进入@祢的院；@@@@全心颂@赞，"}
+        ]},
+        { "b": true, "line": [
+          {"chord":"Gm/F@@@@Bb/C@@@@@C7@@@F@@@@F/A@@@@","n":"3 2_ b2_ ~ ! 2_ =2· | 1 7, 1_ 7,_ ! 6,_ 5,_ ~ | 5, - - - | 5, 1_ 7,_ ~ ! 7,_ 1· | 2 1_ 7,_ ~ ! 7,_ 1· |","lyric":"献上为@祭，是嘴唇的果子。@@@@在祢里@面一无挂@虑，"}
+        ]},
+        { "b": true, "line": [
+          {"chord":"Bbmaj7@@@@@@@@Gm@@@@Gm/F@@@@Bb/C@@@C7","n":"3 - 6, b6,_ =6,_ ~ | 6, - - - | 6, 2_ b2_ ~ ! 2_ =2· | 3 2_ b2_ ~ ! 2_ =2· | 1 7, 7,_ 1 2_ |","lyric":"喜@乐满溢。@@@@常常感@谢，不住祷@告，盼望在於祢。"}
+        ]},
+        { "b": true, "line": [
+          {"chord":"@@@@F@@@@@@@C/E@A/C# Dm@@@@","n":"0 5 5 1 | 2 - 1· 3_ | 0 5 5 1 | 2 - 3· 1_ ~ | 1 - 0 1 |","lyric":"@我要全心@赞美，@跳舞颂扬@祢名，@@@在"}
+        ]},
+        { "b": true, "line": [
+          {"chord":"Bb@@@@Gm@@@Bb/C@@@C7@@@@F@@@","n":"4 3_ 4_ ~ 4 5 | 6 1 7, 1 | 3 - 3_ 4 2_ | 0 5 5 1 | 2 - 1· 3_ |","lyric":"祢殿中@一日胜过在世@上千日。@我要全心@赞美，"}
+        ]},
+        { "b": true, "line": [
+          {"chord":"@@@@C/E@@A/C#@Dm@@@@Gm@@@@Bb/C@@@@F@@@","n":"0 5 5 1 | 2 2_ 2_ ~ ! 2_ 3 1_ ~ | 1 - 0 1 | 4 3_ 4_ ~ 4 5 | 6 1 7,_ 2 1_ ~ | 1 - - - ||/","lyric":"@赞美还要赞美@不停，@@@义人棚里@欢呼声永不息。@@@@"}
+        ]}
       ]
-    ]
-  }
-]
+    }
+  ]
 }

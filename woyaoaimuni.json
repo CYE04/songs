@@ -1,11 +1,14 @@
 {
   "version": "1",
   "created": "YuEn",
-  "createdTime": "2026-05-19 19:45:11",
+  "createdTime": "2026-11-29 15:18:47",
   "id": "woyaoaimuni",
   "title": "我要爱慕你",
+  "titleEn": "I Adore You",
   "artist": "约书亚乐团",
-  "sub": "约书亚乐团 【坚强的爱】 黄川宁 Takafumi Nagasawa（长泽崇史）词曲",
+  "sub": "【坚强的爱】(2014) 黄川宁译",
+  "lyricist": "Takafumi Nagasawa（长泽崇史）",
+  "composer": "Takafumi Nagasawa（长泽崇史）",
   "origKey": "E",
   "timeSign": "4/4",
   "bpm": 66,
@@ -14,68 +17,32 @@
   "lrc": "https://cecpadua.github.io/resouces/lyrics/woyaoaimuni.lrc",
   "youtube": "https://youtu.be/F0_FeyRNq8E?si=b8zvAdJrHJJgA1Ef",
   "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/woyaoaimuniE.jpg",
+  "align": "strict",
   "sections": [
   {
     "name": "我要爱慕你",
     "lines": [
-      [
-        {"chord":"E","n":"3 sp - sp","lyric":"耶"},
-        {"chord":"B/D#","n":"2 sp - sp | sp","lyric":"稣"},
-        {"chord":"C#m7","n":"5_ 3_","lyric":"我要"},
-        {"chord":"","n":"2_ 1_","lyric":"爱慕"},
-        {"chord":"E/B","n":"1 sp - sp | sp","lyric":"祢，"},
-        {"chord":"A","n":"5_ 3_","lyric":"我要"},
-        {"chord":"","n":"2_ 1_","lyric":"爱慕"},
-        {"chord":"E/G#","n":"1·","lyric":"祢，"},
-        {"chord":"","n":"5,_ sp | sp","lyric":"倾"},
-        {"chord":"F#m7","n":"1_ 1_","lyric":"倒我"},
-        {"chord":"ㅤㅤㅤㅤㅤㅤ B","n":"2_ ( 3_ sp 3_ ) ( 2_ sp 2 ) sp |","lyric":"的生ㅤㅤ命"}
-      ],
-      [
-        {"chord":"E","n":"3 sp - sp","lyric":"祢"},
-        {"chord":"G#/B#","n":"2 sp - sp | sp","lyric":"是"},
-        {"chord":"C#m7","n":"5_ 3_","lyric":"我唯"},
-        {"chord":"","n":"2_ 1_","lyric":"一所"},
-        {"chord":"E/B","n":"1·","lyric":"求，ㅤ"},
-        {"chord":"","n":"5,_ sp | sp","lyric":"让"},
-        {"chord":"F#m7","n":"6,_ 1_","lyric":"我心"},
-        {"chord":"","n":"1_ 3_","lyric":"单单"},
-        {"chord":"Bsus4","n":"2·","lyric":"渴ㅤ"},
-        {"chord":"","n":"1_ sp | sp","lyric":"幕"},
-        {"chord":"E","n":"[v1 1 sp - sp - sp - sp :| ]v","lyric":"祢！"}
-      ],
-      [
-        {"chord":"E","n":"1 sp - sp [v2","lyric":"祢！"},
-        {"chord":"","n":"1_ sp_ 2_ sp","lyric":"我ㅤ心"},
-        {"chord":"ㅤㅤ ㅤㅤㅤㅤㅤㅤA","n":"3_ sp_ ( 1_ sp || sp 1 ) ]v","lyric":"满ㅤ溢"},
-        {"chord":"","n":"sp - sp sp","lyric":"ㅤ"},
-        {"chord":"","n":"1_ sp_ 2_ sp","lyric":"我ㅤ心"},
-        {"chord":"ㅤㅤㅤㅤㅤㅤㅤE/G#","n":"3_ sp_ ( 1_ sp | sp 1 ) sp - sp","lyric":"满ㅤ溢ㅤㅤㅤㅤㅤㅤㅤ"},
-        {"chord":"","n":"1_ sp_ 2_","lyric":"对ㅤ祢"},
-        {"chord":"","n":"3_ sp_ ( 4_ sp | )","lyric":"的ㅤ爱"}
-      ],
-      [
-        {"chord":"ㅤF#m7","n":"( sp 4_ ) 3_ sp","lyric":"ㅤㅤ和"},
-        {"chord":"","n":"2_ 1_ sp","lyric":"思念"},
-        {"chord":"B","n":"0_ 1_ sp","lyric":"ㅤ无"},
-        {"chord":"ㅤㅤㅤㅤㅤㅤㅤㅤE","n":"5_ sp_ ( 3_ sp | sp 3 ) sp - sp","lyric":"止ㅤ尽；"},
-        {"chord":"E7","n":"1_ 2_ sp","lyric":"让我"},
-        {"chord":"ㅤㅤㅤㅤㅤㅤ A","n":"3_ sp_ ( 1_ sp | sp 1 ) sp - sp","lyric":"走ㅤ向"},
-        {"chord":"","n":"6_ sp_ 5_ sp","lyric":"祢ㅤ的"},
-        {"chord":"","n":"3_ sp_ ( 5_ sp | )","lyric":"身ㅤ旁，"}
-      ],
-      [
-        {"chord":"ㅤE/G#","n":"( sp 5· ) sp","lyric":"ㅤㅤ"},
-        {"chord":"","n":"3__ sp__ 2__ sp","lyric":"贴ㅤ近"},
-        {"chord":"","n":"1·","lyric":"祢，"},
-        {"chord":"","n":"5,_ sp | sp","lyric":"主"},
-        {"chord":"F#m7","n":"6,_ sp_ 1_","lyric":"啊ㅤ我"},
-        {"chord":"","n":"1_ sp_ 3_ sp","lyric":"渴ㅤ慕"},
-        {"chord":"Bsus4","n":"2· sp","lyric":"寻"},
-        {"chord":"","n":"1_ sp | sp","lyric":"求"},
-        {"chord":"","n":"1 sp - sp - sp - sp ||/","lyric":"祢！"}
-      ]
+      { "b": true, "line": [
+        {"chord":"E@B/D#@C#m7@@@E/B@A@@@E/G#@F#m7@@@B@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 - 2 - | 5_ 3_ ! 2_ 1_ 1 - | 5_ 3_ ! 2_ 1_ 1· 5,_ | 1_ 1_ ! 2_ 3_ 2 - |","lyric":"耶@稣，@我要爱慕你，@我要爱慕你，倾倒我的生命。@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"E@G#/C,(B/D#)@C#m7@@@E/B@F#m7@@@Bsus4 B@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 - 2 - | 5_ 3_ ! 2_ 1_ 1· 5,_ | 6,_ 1_ ! 1_ 3_ 2 ~ 2_ 1_ |","lyric":"你@是@我唯一所求，让我心单单渴@慕 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"},
+        {"chord":"E@@@ @ @ @","n":"[v1 1 - - - :| ]v","lyric":"你。@@@ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"E@(D/E,(F)@E/G#)@ @ @ @ @ @","n":"[v2 1 - 1_ 2_ ! 3_ ([ 1_ || ]v","lyric":"你。@我心满溢， @ @ @ @ @"},
+        {"chord":"A,Bb@@@@@E/G#,F/A@@@@@ @ @ @ @ @ @ @ @ @ @ @","n":"1 ]) - 1_ 2_ ! 3_ 1_ ~ | 1 - 1_ 2_ ! 3_ ([ 4_ |","lyric":"@@我心满溢，@@对你的爱 @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"F#m7,Gm7@@@B,C@@@E,F@(D/E,(Eb/F@E/G#),F/A)@A,Bb@B/A,C/Bb@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"4_ ]) 3_ ! 2_ 1_ ! 0_ 1_ ! 5_ 3_ ~ | 3 - 1_ 2_ ! 3_ 1_ ~ | 1 - 6_ 5_ ! 3_ ([ 5_ |","lyric":"@和思念@无止尽。@@让我走向@@你的身旁 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"E/G#,F/A (G#/C),(A/C#)@@C#m7,Dm7@F#m7,Gm7@@@Bsus4,Csus4 B,C@E,F@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5 ]) ~ 5_ 3__ 2__ 1· 5,_ | 6,_ 1_ ! 1_ 3_ 2 ~ 2_ 1_ | 1 - - - ||/","lyric":"@@贴近你，主啊，我渴慕寻@求你。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]}
     ]
   }
+],
+  "sectionLabels": [
+  {"label":"Chorus","sec":0,"line":2,"x":0.1909,"dy":-5}
 ]
 }

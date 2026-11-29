@@ -1,11 +1,14 @@
 {
   "version": "1",
   "created": "YuEn",
-  "createdTime": "2026-05-13 19:28:12",
+  "createdTime": "2026-11-29 15:17:51",
   "id": "woxuanzexile",
   "title": "我选择喜乐",
+  "titleEn": "",
   "artist": "赞美之泉",
-  "sub": "赞美之泉【我能给你什么】(2024)(诗43:4；腓4:4；帖前5:16-18；林前13:7) 郑懋柔词 游智婷曲",
+  "sub": "【我能给你什么】(2024)(诗43:4；腓4:4；帖前5:16-18；林前13:7)",
+  "lyricist": "郑懋柔",
+  "composer": "游智婷",
   "origKey": "G",
   "timeSign": "4/4",
   "bpm": 145,
@@ -14,109 +17,33 @@
   "lrc": "https://cecpadua.github.io/resouces/lyrics/woxuanzexile.lrc",
   "youtube": "https://youtu.be/hfNEM3uJfYc?si=2fUGHbWIrmlwNtVx",
   "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/woxuanzexileG.jpg",
- "sections": [
+  "align": "strict",
+  "sections": [
   {
     "name": "我选择喜乐",
     "lines": [
       { "b": true, "line": [
-        {"chord":"","n":"0 3 2 1 sp | sp","lyric":""},
-        {"chord":"C","n":"6,·","lyric":""},
-        {"chord":"","n":"( 1_ sp 1 ) - sp | sp","lyric":""},
-        {"chord":"G","n":"7,·","lyric":""},
-        {"chord":"","n":"( 2_ sp 2 ) - sp | sp","lyric":""},
-        {"chord":"Em","n":"2·","lyric":""},
-        {"chord":"","n":"( 1_ sp 1 ) - sp | sp","lyric":""},
-        {"chord":"D","n":"7,·","lyric":""},
-        {"chord":"","n":"( 1_ sp 1_ )","lyric":""},
-        {"chord":"{sp}{sp}{sp}{sp}{sp}G","n":"2· sp | sp 1 - - - sp |","lyric":""}
+        {"chord":"@@@@C@@@D@@@G@@@Em@@@C@@@D@@@G@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"0 3 2 1 | 6,· 1_ ~ 1 - | 7,· 2_ ~ 2 - | 3· 3_ ~ 3 - | 2· 1_ ~ 1 - | 4,· 1_ ~ 1 - | 7,· 1_ ~ ! 1_ 2· | 1 - - - |","lyric":"@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"","n":"0","lyric":"{sp}"},
-        {"chord":"","n":"3","lyric":"我"},
-        {"chord":"","n":"2","lyric":"来"},
-        {"chord":"","n":"1 sp || sp","lyric":"到"},
-        {"chord":"C","n":"6,","lyric":"神"},
-        {"chord":"","n":"#5,_ ( 6,_ sp 6, ) - sp | sp","lyric":"面前，"},
-        {"chord":"D","n":"0","lyric":"{sp}"},
-        {"chord":"","n":"2","lyric":"最"},
-        {"chord":"","n":"1","lyric":"喜"},
-        {"chord":"","n":"6, sp |","lyric":"乐"},
-        {"chord":"G","n":"5,","lyric":"神"},
-        {"chord":"","n":"#4,_ ( 5,_ sp 5, ) - sp |","lyric":"面前，"},
-        {"chord":"Em","n":"0 0 0","lyric":"{sp}"},
-        {"chord":"","n":"5, sp |","lyric":"弹"},
-        {"chord":"Am","n":"4, - - 1 sp |","lyric":"琴，{sp}跳"}
+        {"chord":"@@@@C@@@@D@@@G@@@@Em@@@Am@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"0 3 2 1 || 6, #5,_ 6,_ ~ 6, - | 0 2 1 6, | 5, #4,_ 5,_ ~ 5, - | 0 0 0 5, | 4, - - 1 |","lyric":"@我来到神面前，@@@最喜乐神面前，@@@@@弹琴，@@跳 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"D","n":"7,","lyric":"舞,"},
-        {"chord":"","n":"7,","lyric":"大"},
-        {"chord":"","n":"1","lyric":"声"},
-        {"chord":"","n":"2 sp | sp","lyric":"欢"},
-        {"chord":"G","n":"5, sp - sp - sp - sp | sp","lyric":"呼；"},
-        {"chord":"","n":"0","lyric":"{sp}"},
-        {"chord":"","n":"3","lyric":"我"},
-        {"chord":"","n":"2","lyric":"来"},
-        {"chord":"","n":"1 sp | sp","lyric":"到"},
-        {"chord":"C","n":"6, sp","lyric":"神"},
-        {"chord":"","n":"#5,_ ( 6,_ sp 6, ) - sp | sp","lyric":"面前"},
-        {"chord":"D","n":"0","lyric":"{sp}"},
-        {"chord":"","n":"2","lyric":"最"},
-        {"chord":"","n":"1","lyric":"喜"},
-        {"chord":"","n":"6 sp sp |","lyric":"乐"}
+        {"chord":"D@@@G@@@@@@@C@@@@D@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"7, 7, 1 2 | 5, - - - | 0 3 2 1 | 6, #5,_ 6,_ ~ 6, - | 0 2 1 6, |","lyric":"舞，大声欢呼；@@@@我来到神面前，@@@最喜乐 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"G","n":"5,","lyric":"神"},
-        {"chord":"","n":"#4,_ ( 5,_ 5, ) - sp | sp","lyric":"面前，"},
-        {"chord":"Em","n":"0 0 0","lyric":"{sp}"},
-        {"chord":"","n":"5, sp | sp","lyric":"有"},
-        {"chord":"Am","n":"4,·","lyric":"了"},
-        {"chord":"","n":"( 1_ 1 ) - sp | sp","lyric":"你，"},
-        {"chord":"D","n":"7,·","lyric":"我"},
-        {"chord":"","n":"( 1_ 1 )","lyric":"就"},
-        {"chord":"","n":"2 sp | sp","lyric":"喜"},
-        {"chord":"G","n":"1 - - - sp | sp","lyric":"乐。{sp}{sp}{sp}{sp}{sp}"},
-        {"chord":"","n":"0","lyric":"{sp}"},
-        {"chord":"","n":"3","lyric":"我"},
-        {"chord":"","n":"2","lyric":"选"},
-        {"chord":"","n":"1 sp ||","lyric":"择"}
+        {"chord":"G@@@@Em@@@Am@@@D@@@G@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5, #4,_ 5,_ ~ 5, - | 0 0 0 5, | 4,· 1_ ~ 1 - | 7,· 1_ ~ 1 2 | 1 - - - | 0 3 2 1 ||","lyric":"神面前，@@@@@有了你，@@我就@喜乐。@@@@我选择 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"label":"Chorus"},
-        {"chord":"{sp}{sp}C","n":"|: 1· sp ( 1_ 1 ) - sp | sp","lyric":"{sp}喜{sp}乐，","lyric2":"{sp}相{sp}信，"},
-        {"chord":"D","n":"2· sp ( 2_ 2 ) - sp | sp","lyric":"喜{sp}乐，","lyric2":"相{sp}信，"},
-        {"chord":"G","n":"3· sp ( 3_ 3 ) - sp | sp","lyric":"喜{sp}乐，","lyric2":"相{sp}信，"},
-        {"chord":"Em","n":"2· sp ( 1_ 1 )","lyric":"喜{sp}乐，","lyric2":"相{sp}信，"},
-        {"chord":"","n":"5, sp |","lyric":"靠","lyric2":"祷"},
-        {"chord":"Am","n":"4, - -","lyric":"主","lyric2":"告，"},
-        {"chord":"","n":"1 sp |","lyric":"常","lyric2":"凡"},
-        {"chord":"","n":"7 -","lyric":"常","lyric2":"事"},
-        {"chord":"","n":"2 - sp |","lyric":"喜","lyric2":"谢"}
+        {"label":"Chorus","dx":10,"dy":3},
+        {"chord":"C@@@D@@@G@@@Em@@@Am@@@D@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|: 1· 1_ ~ 1 - | 2· 2_ ~ 2 - | 3· 3_ ~ 3 - | 2· 1_ ~ 1 5, | 4, - - 1 | 7, - 2 - |","lyric":"喜乐，@@喜乐，@@喜乐，@@喜乐，@靠主@@常常@喜@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"相信，@@相信，@@相信，@@相信，@祷告，@@凡事@谢@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"G","n":"5, - - - sp |","lyric":"乐。","lyric2":"恩。"},
-        {"chord":"","n":"0","lyric":"{sp}","lyric2":"{sp}"},
-        {"chord":"","n":"3","lyric":"我","lyric2":"我"},
-        {"chord":"","n":"2","lyric":"选","lyric2":"选"},
-        {"chord":"","n":"1 sp |","lyric":"择","lyric2":"择"},
-        {"chord":"C","n":"1· sp ( 1_ 1 ) - sp |","lyric":"喜{sp}乐，","lyric2":"相{sp}信，"},
-        {"chord":"D","n":"2· sp ( 2_ 2 ) - sp |","lyric":"喜{sp}乐，","lyric2":"相{sp}信，"},
-        {"chord":"G{sp}{sp}D/F#","n":"( 3 - 2 ) - sp |","lyric":"喜","lyric2":"相"},
-        {"chord":"Em","n":"1 - - - sp |","lyric":"乐，","lyric2":"信，"},
-        {"chord":"Am","n":"6, 1","lyric":"神在","lyric2":"凡事"},
-        {"chord":"","n":"1 4 sp |","lyric":"这里，","lyric2":"感恩，"}
+        {"chord":"G@@@@@@@C@@@D@@@G@D/F#@Em@@@Am@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5, - - - | 0 3 2 1 | 1· 1_ ~ 1 - | 2· 2_ ~ 2 - | ( 3 - 2 ) - | 1 - - - | 6, 1 1 4 |","lyric":"乐。@@@@我选择喜乐，@@喜乐，@@喜@@@乐，@@@神在这里， @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"恩。@@@@我选择相信，@@相信，@@相@@@信，@@@凡事感恩， @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
       ]},
       { "b": true, "line": [
-        {"chord":"D","n":"[v1 3 1","lyric":"喜乐"},
-        {"chord":"","n":"1_","lyric":"无"},
-        {"chord":"","n":"( 2 1_ ) sp | sp","lyric":"止"},
-        {"chord":"G","n":"1 - - - sp | sp","lyric":"尽。"},
-        {"chord":"","n":"0","lyric":"{sp}"},
-        {"chord":"","n":"3","lyric":"我"},
-        {"chord":"","n":"2","lyric":"选"},
-        {"chord":"","n":"1 sp :| ]v","lyric":"择"},
-        {"chord":"D","n":"[v2 3 1","lyric":"凡事"},
-        {"chord":"","n":"( 2· sp 1_ ) sp | sp","lyric":"相"},
-        {"chord":"G","n":"1 - - - sp | sp 0 0 0 0 sp ]v ||/","lyric":"信。"}
+        {"chord":"D@@@@G@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @","n":"[v1 3 1 1_ ( 2 1_ ) | 1 - - - | 0 3 2 1 :| ]v","lyric":"喜乐无止@尽。@@@@我选择 @ @ @ @ @ @ @ @ @ @ @ @"},
+        {"chord":"D@@@G@@@@@@@ @ @ @ @ @ @ @ @ @ @ @","n":"[v2 3 1 ( 2· 1_ ) | 1 - - - | 0 0 0 0 ||/ ]v","lyric":"凡事相@信。@@@@@@@ @ @ @ @ @ @ @ @ @ @ @"}
       ]}
     ]
   }
