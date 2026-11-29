@@ -1,7 +1,7 @@
 {
   "version": "1",
   "created": "YuEn",
-  "createdTime": "2026-11-28 20:42:27",
+  "createdTime": "2026-11-29 16:37:13",
   "id": "shiwogengxiangni",
   "title": "使我更像祢",
   "titleEn": "",
@@ -63,7 +63,7 @@
   {"label":"Chorus","sec":0,"line":4,"x":0.0493,"dy":0},
   {"label":"To Chorus","style":"jump","sec":0,"line":7,"x":0.9089,"dy":-3},
   {"label":"Bridge","sec":0,"line":6,"x":0.3194,"dy":86},
-  {"label":"Verse","sec":0,"line":1,"x":0.0944,"dy":13},
-  {"label":"Eb/G左手弹低八度G","style":"jump","sec":0,"line":2,"x":0.4551,"dy":147}
+  {"label":"Verse","sec":0,"line":1,"x":0.0902,"dy":12},
+  {"label":"Eb/G左手弹低八度G","style":"jump","sec":0,"line":2,"x":0.455,"dy":143}
 ]
 }
