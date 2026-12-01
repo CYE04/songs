@@ -18,7 +18,7 @@
   "youtube": "",
   "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/maliyaheshengyingBb.jpg",
   "align": "strict",
- "sections": [
+  "sections": [
   {
     "name": "马利亚和圣婴",
     "lines": [
@@ -52,6 +52,6 @@
   }
 ],
   "sectionLabels": [
-  {"label":"接唱第3段","sec":0,"line":1,"x":0.894,"dy":133}
+  {"label":"接唱第3段","sec":0,"line":1,"x":0.834,"dy":136}
 ]
 }
