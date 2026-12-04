@@ -1,7 +1,7 @@
 {
   "version": "1",
   "created": "YuEn",
-  "createdTime": "2026-12-04 17:16:00",
+  "createdTime": "2026-12-04 17:17:57",
   "id": "zhuanyanyangwang",
   "title": "转眼仰望",
   "titleEn": "",
@@ -58,7 +58,7 @@
   {"label":"Verse","sec":0,"line":4,"x":0.08,"dy":0},
   {"label":"Pre-Chorus","sec":0,"line":5,"x":0.1324,"dy":-5},
   {"label":"Chorus","sec":0,"line":6,"x":0.3618,"dy":4},
-  {"label":"间奏：|C| |Am7| |F| |Dm7|G|Am7| |C/G| |F| |Dm7|G|Am7| |C/G| |F| |C/G|G|","style":"jump","sec":0,"line":8,"x":0.1961,"dy":156},
+  {"label":"间奏：|C| |Am7| |F| |Dm7|G|Am7| |C/G| |F| |Dm7|G|Am7| |C/G| |F| |C/G|G|","style":"jump","sec":0,"line":8,"x":0.1965,"dy":138},
   {"label":"Fine","style":"jump","sec":0,"line":2,"x":0.9197,"dy":67}
 ]
 }
