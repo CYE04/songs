@@ -1,0 +1,52 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-12 17:28:04",
+  "id": "yonghuoquannengdeshen",
+  "title": "永活全能的神",
+  "titleEn": "",
+  "artist": "赞美之泉",
+  "sub": "【全能的创造主】（2001）",
+  "lyricist": "陶晓蕾、洪启元",
+  "composer": "游智婷",
+  "origKey": "A",
+  "timeSign": "4/4",
+  "bpm": 110,
+  "mp3": "/upload/yonghuoquannengdeshen.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/quannengdechuangzaozhu.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/yonghuoquannengdeshen.lrc",
+  "youtube": "https://youtu.be/qXqXcWDqeZA",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/yonghuoquannengdeshenA.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "永活全能的神",
+    "lines": [
+      { "b": true, "line": [
+        {"chord":"A@@@@D/A@@@A@@@A@@@@D/A@@@A@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"0_ 1__ 2__ ! 3_ 1_ ! 4_ 3_ ! 2_ 3_ | 3 - - - | 0_ 1__ 2__ ! 3_ 1_ ! 4_ 3_ ! 4_ 5_ | 3 - - - ||","lyric":"@@@@@@@@@@@@@@@@@@@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"A@@@@@@@@F#m@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|: 0_ 1__ 2__ ! 3_ 1_ ! 4_ 3_ ! 2_ 3_ | 0_ 1__ 2__ ! 3_ 1_ ! 4_ 3_ ! 4_ 5_ |","lyric":"@他已胜过黑暗权势，@他已超乎天下万有， @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"@他的名要称为至高，@他的国度满有荣耀， @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"D@@@@@@@Bm7/E@E@ @ @ @ @ @ @ @ @ @ @ @","n":"[v1 0_ 6__ 6__ ! 6_ 6_ ! 6_ 5 1_ | 2 - - - :| ]v","lyric":"@他是永活全能的神。@@@ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"D@@@@@@@E7@E@@ @ @ @ @ @ @ @ @ @ @ @ @","n":"[v2 0_ 6__ 6__ ! 6_ 6_ ! 6_ 5 6_ | 7 - 0 3_ 4_ |","lyric":"@他是永活全能的神。@@哈利 @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"A@E/G#@@@F#m@A/E@@D@Bm@@@E7@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5_ 5· 0_ 5_ ! 6_ 7_ | 1' - - 4_ 5_ | 6_ 6· 0_ 6_ ! 7_ 1'_ | 2' - 0 1'_ 2'_ ||","lyric":"路亚@他已复活。@@哈利路亚@他已得胜。@@他是 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"A@@E/G#@@F#m@C#m@@D@@E@A@E@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|| 3'_ 3' 3'_ 2' ( 1'_ 7_ ) | 1'· 1'_ 7 6_ 7_ | 1'_ 1' 1'_ 2' 2' | 1' - 0 1'_ 2'_ |","lyric":"天上地下，万@王之王，他是永活全能的神。@@他是 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"A@@E/G#@@F#m@C#m@@D@@E@A@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3'_ 3' 3'_ 2' ( 1'_ 7_ ) | 1'· 1'_ 7 6_ 7_ | 1'_ 1' 1'_ 2' 2' | 1' - - - ||/","lyric":"天上地下，万@王之王，他是永活全能的神。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"Chorus","sec":0,"line":4,"x":0.8947,"dy":-2}
+]
+}
