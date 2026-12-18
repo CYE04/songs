@@ -1,0 +1,54 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-18 18:08:06",
+  "id": "zhenguang",
+  "title": "真光",
+  "titleEn": "True Light",
+  "artist": "天韵合唱团",
+  "sub": "【听见】（2003）",
+  "lyricist": "叶薇心",
+  "composer": "温克强",
+  "origKey": "D",
+  "timeSign": "4/4",
+  "bpm": 86,
+  "mp3": "/upload/zhenguang.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/tingjian.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/zhenguang.lrc",
+  "youtube": "https://youtu.be/sTqVXbnbA_U?si=YeLTS9zJ8MJq9gHU",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/zhenguangD.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "真光",
+    "lines": [
+      { "b": true, "line": [
+        {"chord":"D@@@@@Bm@@@@@G2@@@D/F#@@Asus4/E@A@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 - 5 0_ 3__ 5__ | 6_ 5_ ! 3_ 2_ 1 - | ( 6,_ 1_ ) ! 1_ 6,_ ! 5,_ 1 3_ | 2 - - 1_ 2_ |","lyric":"耶@稣，@祢是世界的真光，@从@高天临到地上；@@满有 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"D@@@Bm@@@@G@D/F#@Asus4@A@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"( 3· 6_ ) 5 - | ( 3 1 ) 6, 6,_ 5,_ | ( 6,· 1_ ) 1 3 | 2 - - - |","lyric":"真@理@恩@典，住在人@的中间。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"D@@@@@Bm@@@@@G@@@D/F#@@Asus4/E@A@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 - 5 0_ 3__ 5__ | 6_ 5_ ! 3_ 2_ 1 - | ( 6,_ 1_ ) ! 1_ 6,_ ! 5,_ 1 3_ | 2 - - 1_ 2_ |","lyric":"耶@稣，@祢像清晨的日光，@照@亮死荫的幽暗，@@满有 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"D@@@Bm@@@@G@A@D@@@Asus4@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"( 3· 6_ ) 5 - | ( 3 1 ) 6, 6,_ 5,_ | 6,· 3_ 2· 1_ | 1 - - - | 0 0 0 0 |","lyric":"怜@悯@心@肠，领人到平安路上。@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"D@@@@@Bm@@@@@@G2@D/F#@@Asus4/E@A@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|: 3_ 2_ ! 3_ 6_ 5 - | 6_ 5_ ! 3_ 2_ 1 1_ 1'_ | 6· 5_ ! 6_ 5 3_ | 5 - - - |","lyric":"我们称谢祢，@上帝的羔羊，祢来带给世人盼望；@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"D@@@@@Bm@@@G@D/A@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3_ 2_ ! 3_ 6_ 5 - | 6_ 5_ ! 6_ 1'_ 6· 5_ | 5· 6_ 5 3 |","lyric":"我们称谢祢，@上帝的羔羊，我们生命因 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Em7@Asus4 A D@@@D@@@ @ @ @ @ @ @ @ @ @","n":"[v1 2· 1_ 6, 1 | 1 - - - | ~4 1 - 0 0 :| ]v","lyric":"祢得着真光。@@@@@@@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"chord":"Em7@Asus4 G/A@ @ @ @","n":"[v2 2· 3_ 5 ( 6_ 1'_ )","lyric":"祢得着真@ @ @ @ @"},
+        {"chord":"D@@@D2@@@ @ @ @ @ @ @ @","n":"| 1' - - - | ~4 1' - - 0 ||/","lyric":"光！@@@@@@@ @ @ @ @ @ @ @"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"Chorus","sec":0,"line":4,"x":0.0657,"dy":0}
+]
+}
