@@ -1,0 +1,43 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-19 10:40:06",
+  "id": "0578rongyaoguizhumingge",
+  "title": "0578荣耀归主名歌",
+  "titleEn": "Glory To His Name",
+  "artist": "诗歌本",
+  "sub": "【赞美诗歌 1608】",
+  "lyricist": "Elisha A. Hoffman",
+  "composer": "John H. Stockton",
+  "origKey": "Ab",
+  "timeSign": "4/4",
+  "bpm": 96,
+  "mp3": "/upload/0578rongyaoguizhumingge.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/hongbenben.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/0578rongyaoguizhumingge.lrc",
+  "youtube": "https://youtu.be/1-xRBsUYAOA?si=0NwNqZjL4MPVFpJ6",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/0578rongyaoguizhuminggeAb.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "0578荣耀归主名歌",
+    "lines": [
+      { "b": true, "line": [
+        {"chord":"Ab@@Ab/C@@Db@Ab@Ab@@@@@Ab@Eb@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 3·_ 2__ 1 1·_ 7,__ | 6, 1 5, - | 3 3·_ 3__ 5 5·_ 3__ | 1 3 2 - |","lyric":"在十架上我救主舍命，@靠主十架我罪得洗净，@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"我今靠主脱离罪权势，@有主时常住在我心内，@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric3":"主宝贝血将我全释放，@靠主恩典我心甚快乐，@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Ab@@Ab/C@@Db@Ab@Ab/Eb@Eb7@Ab@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 3·_ 2__ 1 1·_ 7,__ | 6, 1 5, - | 3· 1_ 3 2 | 1 - - 0 |","lyric":"除我重担安慰我伤心，@荣耀归主名。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"如此蒙恩我实在不配，@荣耀归主名。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric3":"赞美我主时常洁净我，@荣耀归主名。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Db@@@Ab@@@Ab@Ab/C@Eb@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"1· 1_ 1 6, | ( 5,· 6,_ 1 ) 0 | 3· 3_ 3 1 | ( 2· 3_ 2 ) 0 |","lyric":"荣耀归主名，@@@荣耀归主名，@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Ab@@Ab/C@@Db@Ab@Ab/Eb@Eb7@Ab@@@Db@Ab@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 3·_ 2__ 1 1·_ 7,__ | 6, 1 5, - | 3· 1_ 3 2 | 1 - - 0 || 1 - 1 - ||/","lyric":"主宝贝血将我罪洗净，@荣耀归主名。@@@阿@们@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"Chorus","sec":0,"line":2,"x":0.0431,"dy":4}
+]
+}
