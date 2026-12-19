@@ -1,0 +1,49 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-19 09:48:01",
+  "id": "zuozaibaozuoshangshengjiegaoyang",
+  "title": "坐在宝座上圣洁羔羊",
+  "titleEn": "The Holy Lamb On The Throne",
+  "artist": "赞美之泉",
+  "sub": "【全新的你】（2000） / 有情天音乐《严冬里也有春天》（1999）",
+  "lyricist": "葛兆昕",
+  "composer": "葛兆昕",
+  "origKey": "C",
+  "timeSign": "4/4",
+  "bpm": 80,
+  "mp3": "/upload/zuozaibaozuoshangshengjiegaoyang.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/quanxindeni.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/zuozaibaozuoshangshengjiegaoyang.lrc",
+  "youtube": "https://youtu.be/3XU1UGYdSc8?si=1OpDP6u6pgAvPeka",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/zuozaibaozuoshangshengjiegaoyangC.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "坐在宝座上圣洁羔羊",
+    "lines": [
+      { "b": true, "line": [
+        {"chord":"C@@@G/B@@Am@@@Bb/G,(Gm7) F@G@@@Em@Am@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3_ 5_ ! 5_ 3_ 2 5_ 7,_ | ( 2·_ 1__ ) 1 - - | 6· 1_ ! 7,_ 1_ ! 2_ 6_ | 5 - - - |","lyric":"坐在宝座上圣洁羔@羊，@@我们俯伏敬拜你。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Dm7@G G/F@Em7@@Am@Dm7@@@Dm/C@@@Bb@G7@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"4· 1'_ 7 ~ 7_ 6_ | 5 3_ 2_ 1 - | 4_ 3_ ! 2_ 1_ ! 4_ 3_ ! ( 2_ 1_ ) | 2 - - - |","lyric":"昔在、今@在、以后永在，@唯有你是全能真@神。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"C@@@G/B@@Am@@@Bb/G,(Gm7) F@G@@@Em@Am@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3_ 5_ ! 5_ 3_ 2 5_ 7,_ | ( 2·_ 1__ ) 1 - - | 6· 1_ ! 7,_ 1_ ! 2_ 6_ | 5 - - - |","lyric":"坐在宝座上尊贵羔@羊，@@我们俯伏敬拜你。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Dm7@G G/F@Em7@@Am@F@@C/E@@@Dm@Bb@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"4· 1'_ 7 ~ 7_ 6_ | 5 2'_ 7_ 1' - | 6 7_ 1'_ ! 5_ 1'_ ! 7_ 1'_ | ([ 2' - - - ||","lyric":"颂赞、尊@贵、荣耀权势，@都归给你直到永远。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"G7@@@@@C@@@@C/B,(G/B) Am@Am/G@@@Fmaj7@@@G7@@@C@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"2' ]) - 0_ 5_ ! 1'_ 7_ || 1' - 0_ 5_ ! 1'_ 7_ | 1' - - 0_ 6__ 7__ | ( 1'_ 6_ ) ! 6_ 3'_ ! 2'_ 2'_ ! 7__ 6·_ | 5 -","lyric":"@@@万王之王，@@万主之主，@@@唯有你@配得敬拜和尊崇。@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"G7@@@C@@@@C/B,(G/B) Am@Am/G@@@Fmaj7@@@G7@@@C@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"0_ 5_ ! 1'_ 7_ | 1' - 0_ 5_ ! 1'_ 7_ | 1' - - 0_ 6__ 7__ | 1'_ 6_ ! 6_ 3'_ ! 2'_ 2'_ ! 1'__ 7·_ | 1' - - - ||/","lyric":"@万王之王，@@万主之主，@@@我们高举你圣名直到永远。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"Chorus","sec":0,"line":4,"x":0.108,"dy":19}
+]
+}
