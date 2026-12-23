@@ -1,0 +1,56 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-24 00:20:08",
+  "id": "yiqiegesongzanmei",
+  "title": "一切歌颂赞美",
+  "titleEn": "S'gala Puji Syukur",
+  "artist": "赞美之泉",
+  "sub": "【彩虹下的约定】（1999）",
+  "lyricist": "Niko Njotorahardjo（蒋忠译）",
+  "composer": "Niko Njotorahardjo",
+  "origKey": "F",
+  "timeSign": "4/4",
+  "bpm": 145,
+  "mp3": "/upload/yiqiegesongzanmei.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/caihongxiadeyueding.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/yiqiegesongzanmei.lrc",
+  "youtube": "https://youtu.be/u7wvGKbL648?si=x6__TiJBu3ls0Cnl",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/yiqiegesongzanmeiF.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "一切歌颂赞美",
+    "lines": [
+      { "b": true, "line": [
+        {"chord":"F@@@C或Am@@@@Bb@@@F@@@F@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 3 3 3 | 2 2 0 3_ 2_ | 1 1 1 6, | 5, 0 0 0 | 3 3 3 3 |","lyric":"一切歌颂赞美，@都归我主我的神，@@@你是配得 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Dm@@@Gm或Eb@@@C@@@F@@@F/A@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5 1 2_ 3· | 2 - - - | 5 4 3 2 | 5 5 5· 6_ | ( 3_ 2_ ) 1 0· 1_ |","lyric":"歌颂与赞美，@@@哦——！@@@我们高声呼@喊，@高 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Bb@@@F@@@F,(F@{sp},Dm@C,Gm@{sp},C7)@F@@@Bb/C@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"2 1 1 6, | 5, 0 0 0 | 3 - - - | ( 2 3 ) - 2 | 1 - - - | ~4 1 - - - ||","lyric":"举耶稣圣名，@@@哈@@@利@@路亚。@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"F@@@F/A@@@@@Bb@@@Bbm@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|| 3 5 5· 5_ | 6 5_ 5_ ! 0_ ( 3 2_ ) | 1 1 1· 1_ | 2 1_ ! 1_ ~ 1 - |","lyric":"赞美主，哈利路亚！@哦，@赞美主，哈利路亚！@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"F或F/C@@@Dm@@@Gm或Eb@@@C@@@F@@@F/A@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 - - - | ( 3 5 ) - 3 | 2 - - - | 5 4 3 2 | 3 5 5· 5_ | 6 5_ 5_ 0 ( 3_ 2_ ) |","lyric":"哈@@@利@@路亚。@@@哦——！@@@赞美主，哈利路亚！@哦，@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Bb@@@Bbm@@@@F,(F@{sp},Dm@C,Gm@{sp},C7)@F@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"1 1 1· 1_ | 2 1_ 1_ ~ 1 - | 3 - - - | ( 2 3 ) - 2 | 1 - - - ||/","lyric":"赞美主，哈利路亚！@@哈@@@利@@路亚。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"(第2.5拍)","style":"jump","sec":0,"line":2,"x":0.45,"dy":-2},
+  {"label":"(第2.5拍)","style":"jump","sec":0,"line":2,"x":0.62,"dy":-2},
+  {"label":"Chorus","sec":0,"line":3,"x":0.0028,"dy":-24},
+  {"label":"(【1】【2】两种拍子均可)","style":"jump","sec":0,"line":2,"x":0.2957,"dy":128},
+  {"label":"【1】","style":"jump","sec":0,"line":3,"x":0.355,"dy":3},
+  {"label":"【2】","style":"jump","sec":0,"line":4,"x":0.8603,"dy":0},
+  {"label":"(第2.5拍)","style":"jump","sec":0,"line":5,"x":0.4916,"dy":23},
+  {"label":"(第2.5拍)","style":"jump","sec":0,"line":5,"x":0.6817,"dy":25}
+]
+}
