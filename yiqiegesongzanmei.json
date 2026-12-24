@@ -1,7 +1,7 @@
 {
   "version": "1",
   "created": "YuEn",
-  "createdTime": "2026-12-24 00:20:08",
+  "createdTime": "2026-12-24 08:54:03",
   "id": "yiqiegesongzanmei",
   "title": "一切歌颂赞美",
   "titleEn": "S'gala Puji Syukur",
@@ -44,8 +44,8 @@
   }
 ],
   "sectionLabels": [
-  {"label":"(第2.5拍)","style":"jump","sec":0,"line":2,"x":0.45,"dy":-2},
-  {"label":"(第2.5拍)","style":"jump","sec":0,"line":2,"x":0.62,"dy":-2},
+  {"label":"(第2.5拍)","style":"jump","sec":0,"line":2,"x":0.3729,"dy":26},
+  {"label":"(第2.5拍)","style":"jump","sec":0,"line":2,"x":0.5446,"dy":23},
   {"label":"Chorus","sec":0,"line":3,"x":0.0028,"dy":-24},
   {"label":"(【1】【2】两种拍子均可)","style":"jump","sec":0,"line":2,"x":0.2957,"dy":128},
   {"label":"【1】","style":"jump","sec":0,"line":3,"x":0.355,"dy":3},
