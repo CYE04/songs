@@ -1,0 +1,56 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-26 14:19:35",
+  "id": "nidexinshiguangda",
+  "title": "你的信实广大",
+  "titleEn": "Great Is Thy Faithfulness",
+  "artist": "诗歌本",
+  "sub": "【传统圣诗】",
+  "lyricist": "Thomas O. Chisholm (1866-1960)",
+  "composer": "William M. Runyan (1870-1957)",
+  "origKey": "C",
+  "timeSign": "3/4",
+  "bpm": 88,
+  "mp3": "/upload/nidexinshiguangda.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/hongbenben.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/nidexinshiguangda.lrc",
+  "youtube": "https://youtu.be/Q9BKncGDoI4?si=ozZ6GOg_m9oh2Fl4",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/nidexinshiguangdaC.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "你的信实广大",
+    "lines": [
+      { "b": true, "lyricPrefix": ["1.","2.","3."], "line": [
+        {"chord":"C@@Dm7@@G7@@F/C C@ @ @ @ @ @ @ @ @ @ @","n":"3 3 3 | 3 2 2 | 4 4 4 | 4 3 - |","lyric":"你的信实广大，我神我天父，@ @ @ @ @ @ @ @ @ @ @ @","lyric2":"春夏秋冬四季，又栽种收成，@ @ @ @ @ @ @ @ @ @ @ @","lyric3":"你赦免我罪愆，赐我永平安，@ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "lyricPrefix": ["1.","2.","3."], "line": [
+        {"chord":"F@@C/E@@D7@@G@@ @ @ @ @ @ @ @ @ @ @ @","n":"6 7 6 | 5 4 3 | 2 3 #4 | 5 - - |","lyric":"绝无转动影儿，藏在你心。@@ @ @ @ @ @ @ @ @ @ @ @","lyric2":"日月星辰时刻，旋转不止。@@ @ @ @ @ @ @ @ @ @ @ @","lyric3":"你的荣光亲自，安慰导引。@@ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "lyricPrefix": ["1.","2.","3."], "line": [
+        {"chord":"G7@@C@@C/E@@F@@ @ @ @ @ @ @ @ @ @ @ @","n":"5 6 7 | 1'· 7_ 6 | 5 4 3 | 3 2 - |","lyric":"你不改变的慈爱永不转移，@ @ @ @ @ @ @ @ @ @ @ @","lyric2":"宇宙万物都为造物主见证，@ @ @ @ @ @ @ @ @ @ @ @","lyric3":"日日加力更赐我光明盼望，@ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "lyricPrefix": ["1.","2.","3."], "line": [
+        {"chord":"F#dim@@C/G@@F/G@G7 C@@ @ @ @ @ @ @ @ @ @ @","n":"6 7 1' | 1'· 5_ 5 | 3 4 7, | 1 - - ||","lyric":"无始无终的神施恩不尽。@@ @ @ @ @ @ @ @ @ @ @ @","lyric2":"诉说天父莫大信实仁慈。@@ @ @ @ @ @ @ @ @ @ @ @","lyric3":"你所赐的恩爱永无止尽。@@ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"G@@C@@@A7@@Dm@@@ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|| 5 5 2 | 4·_ 3__ 3 - | 6 6 3 | 5·_ 4__ 4 - |","lyric":"你信实何广大，@你信实何广大，@ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"G@@C@@G/D@D7 G@@ @ @ @ @ @ @ @ @ @ @","n":"5 6 7 | 1' 5 6 | 7 1' 6 | 5 - - |","lyric":"每早晨赐下新丰盛恩惠；@@ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"G7@@C@@C/E@@F@@ @ @ @ @ @ @ @ @ @ @ @","n":"5 6 7 | 1'· 7_ 6 | 5 4 3 | 3 2 - |","lyric":"我一切需要，你手丰富预备；@ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"F#dim@@C/G@@F/G@G7 C@@ @ @ @ @ @ @ @ @ @ @","n":"6 7 1' | 1'· 5_ 5 | 3 4 7, | 1 - - ||/","lyric":"你信实何广大！显在我身。@@ @ @ @ @ @ @ @ @ @ @ @"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"Verse","sec":0,"line":0,"x":0.04,"dy":-2},
+  {"label":"Chorus","sec":0,"line":4,"x":0.0656,"dy":-3}
+]
+}
