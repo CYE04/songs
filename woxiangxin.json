@@ -1,0 +1,59 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-28 18:49:50",
+  "id": "woxiangxin",
+  "title": "我相信",
+  "titleEn": "I Believe",
+  "artist": "赞美之泉",
+  "sub": "【I Believe】（2019）",
+  "lyricist": "曾祥怡",
+  "composer": "曾祥怡、游智婷",
+  "origKey": "F",
+  "timeSign": "4/4",
+  "bpm": 68,
+  "mp3": "/upload/woxiangxin.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/laixiangyehehuagechang.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/woxiangxin.lrc",
+  "youtube": "https://youtu.be/j69OWSfUlhM?si=nPluGEdZT1To4h8o",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/woxiangxinF.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "我相信",
+    "lines": [
+      { "b": true, "line": [
+        {"chord":"F@C/E@Dm@C/E@F@C/E@Bb@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3,/1, - 2,/7,, 5, | 3,/1, - 2,/7,, - | 3,/1, - 2,/7,, 5, | 1/1, - - 5,_ 4,_ |","lyric":"@@@@@@@@@@@@@@@我相 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"F@@@@@C/E@@@@Bb/D@C@@@F@@@@Bb@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3,· 3,_ ! 3,_ 4,_ ! 5,_ 6,_ | 5, - - 6,_ 7,_ | 1· 1_ ! 2_ 1_ ! 7,_ 6,_ | 5, - - 6,_ 7,_ | 1· 1_","lyric":"信天父创造世界，@@我相信耶稣死里复活。@@我相信圣 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"C/Bb@@@Am@Dm@@Gm@G/B@@@C@@@@@@@F,G@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"2_ 1_ ! 2_ 3_ | 5, - - 6,_ 7,_ | 1· 1_ ! 1_ 7,_ ! 7,_ 1_ | 2 - - - | ~4 2 - 3 2 || 1· 5,_","lyric":"灵住在我心，@@赐给我宝贵极大能力。@@@@@I be- lieve,我 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"@@@@Bb/F,C/G@F,G@Dm,Em@@@Bb,C@C,D@@@Dm,Em@C/E,D/F#@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5,_ 5,_ ! 5,_ 4,_ | 4· 3_ 3 - | 1·_ 1__ ~ ! 1_ 3_ 3 4 | 2 - 3 2 | 1· 1_ ! 1_ 1_ ! 2_ 3_ |","lyric":"相信耶稣是真神，@永远@得胜君王。@我敬拜，高举耶稣基 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Bb/F,C/G@F,G@@Bb,C@@@C,D@@F,G@@@@@@@Bb@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"4· 3_ 3 3_ 2_ | 1_ 2_ ! 3_ 2_ ~ 2 1_ 1_ ~ | 1 - - - | 0 0 0 0 |: 4 - 4 4 |","lyric":"督的名，超乎万名之上@的名。@@@@@@@@耶@稣是 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"F/A@@@A7@@@Dm@@@@Bb@@@F/A@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 - - - | 2 - 3 7, | 1 - - 1_ 7,_ | 6, 4 4· 6,_ | 5, 3 3 1_ 2_ |","lyric":"主，@@@耶@稣是主，@@死亡的毒钩，你在哪里？坟墓 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"主，@@@耶@稣是主，@@万膝要跪拜，万口承认，耶稣 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Gm@@@@@@@C@@@ @ @ @ @ @ @ @ @ @ @ @","n":"[v1 3_ 2_ ! 2_ 1_ ! 3_ 2_ ! 2_ 1_ | 2 - - - :| ]v","lyric":"不能胜过复活的能力。@@@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"chord":"Gm@@@@Bb/C@@@ @ @ @ @ @ @ @ @","n":"[v2 3_ 2 1_ 1 6 | ([ 5 - - -","lyric":"基督，世界的主。@@@ @ @ @ @ @ @ @ @"},
+        {"chord":"(C/D)@@@ @ @ @","n":"| 5 ]) - 3 2 ||","lyric":"@@I be- @ @"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"[回来后G调]","style":"jump","sec":0,"line":2,"x":0.7763,"dy":0},
+  {"label":"Chorus","sec":0,"line":2,"x":0.7805,"dy":24},
+  {"label":"Fine","style":"jump","sec":0,"line":4,"x":0.5827,"dy":76},
+  {"label":"Bridge","sec":0,"line":4,"x":0.7338,"dy":21},
+  {"label":"(若升调)","style":"jump","sec":0,"line":5,"x":0.8136,"dy":112},
+  {"label":"To Chorus","style":"jump","sec":0,"line":6,"x":0.8981,"dy":16}
+]
+}
