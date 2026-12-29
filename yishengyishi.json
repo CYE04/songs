@@ -1,0 +1,51 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-29 18:24:59",
+  "id": "yishengyishi",
+  "title": "一生一世",
+  "titleEn": "",
+  "artist": "我心旋律",
+  "sub": "【为荣耀君王预备道路】（2009）",
+  "lyricist": "诗篇 27",
+  "composer": "叶邵家菁",
+  "origKey": "E",
+  "timeSign": "4/4",
+  "bpm": 66,
+  "mp3": "/upload/yishengyishi.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/weirongyaojunwangyubeidaolu.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/yishengyishi.lrc",
+  "youtube": "https://youtu.be/RCE4mZz8Cbk?si=qtkhNxmtU6gP_CbQ",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/yishengyishiE.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "一生一世",
+    "lines": [
+      { "b": true, "line": [
+        {"chord":"@Eadd2@@@@@@G#m7@@@@@Amaj9@@@@@@B7@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5,_ |: 3·_ 3__ 3 ~ 3_ 2_ ! 1_ 3_ ~ | 3_ 5_ ~ 5 - 0_ 5,_ | 3·_ 3__ 3 ~ 3_ 2_ ! 1_ 6,_ ~ | 6,_ 2_ ~ 2 - 0_ 5,_ |","lyric":"耶和华是@我的亮@光，@@@耶和华是@我的拯@救。@@@耶 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"@和华是@我的盾@牌，@@@耶和华是@我的高@台。@@@耶 @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"G#m7@@@@@@Amaj9@@@ @ @ @ @ @ @ @ @ @ @","n":"5·_ 5__ 5 ~ 5_ 3_ ! 2_ 1_ | 2· 6,_ 1· 6,_ |","lyric":"和华是@我性命的保障，我 @ @ @ @ @ @ @ @ @ @"},
+        {"chord":"E/B@@@F#m7@B7@@ @ @ @ @ @ @ @ @","n":"[v1 5, - 1 3 | 2 - - 0_ 5,_ :| ]v","lyric":"还@惧谁呢？@@@耶 @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"E/B@B@E@B7@@@ @ @ @ @ @ @ @ @ @","n":"[v2 5, - 3 2 | 1 - 0_ 3_ ! 3_ 4_ ]v","lyric":"还@惧谁呢？@@有一件 @ @ @ @ @ @ @ @ @"},
+        {"chord":"E@@@@@G#m7@@@@@A@B@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"|: 5 - 0_ 3_ ! 3_ 6_ ~ | 6_ 5_ ~ 5 - 6·_ 5__ | 6 - 5 - |","lyric":"事@@我曾寻@求，@@我仍要@寻@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"E@@@@A@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 - - 3·_ 2__ | 2_ 1_ ~ ! 1_ ( 1__ 2__ ) 1 1_ 2_ |","lyric":"求，@@就是一生@一@世住在 @ @ @ @ @ @ @ @ @ @ @ @"},
+        {"chord":"E/G#@@@C#m@@@F#7@@@ @ @ @ @ @ @ @ @ @ @ @","n":"[v1 3_ 5_ ! 5_ 3_ ! 2_ 1_ ~ ! 1_ 6,_ | 2 - 1 6 |","lyric":"耶和华的殿中，@瞻仰@他荣 @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"Bsus4@B7@@@ @ @ @ @ @","n":"[v1 5 - 0_ 3_ ! 3_ 4_ :| ]v","lyric":"美。@@有一件 @ @ @ @ @"},
+        {"chord":"E/G#,(E/B)@@@C#m@@@ @ @ @ @ @ @ @","n":"[v2 3_ 5_ ! 5_ 3_ ! 2_ 1_ ~ ! 1_ 6,_","lyric":"耶和华的殿中，@寻 @ @ @ @ @ @ @"},
+        {"chord":"F#m@B7@E@@ @ @ @ @ @ @","n":"| 2 - 3 2 | 1 - - ||/","lyric":"求@他的面。@@ @ @ @ @ @ @"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"Chorus","sec":0,"line":2,"x":0.391,"dy":-24}
+]
+}
