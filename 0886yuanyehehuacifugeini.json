@@ -1,0 +1,48 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-29 17:30:12",
+  "id": "0886yuanyehehuacifugeini",
+  "title": "0886愿耶和华赐福给你",
+  "titleEn": "",
+  "artist": "诗歌本",
+  "sub": "【赞美诗歌 1608】",
+  "lyricist": "民数记 6:24-26",
+  "composer": "叶俊明",
+  "origKey": "C",
+  "timeSign": "4/4",
+  "bpm": 96,
+  "mp3": "/upload/0886yuanyehehuacifugeini.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/hongbenben.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/0886yuanyehehuacifugeini.lrc",
+  "youtube": "https://youtu.be/A-GKlEcjXrE?si=xeDFdPSQ-pjF6vA4",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/0886yuanyehehuacifugeiniC.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "0886愿耶和华赐福给你",
+    "lines": [
+      { "b": true, "line": [
+        {"chord":"C@@@@@@F@@@@@G@@@@@@C@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 3_ 2_ ! 1_ 2_ ! 3_ 5_ | 6_ 5_ ! 6_ 1'_ 7 6 | 5_ 7 7_ ! 7_ 7_ ! 6_ 7_ | 1' - - - |","lyric":"@@@@@@@@@@@@@@@@@@@@@@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "lyricPrefix": ["1.","2."], "line": [
+        {"chord":"C@@@@@F或Dm@@@@G@@@@@C@@@(F/G) @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 3_ 2_ 1 ( 2_ 3_ ) | 4 ( 4_ 3_ ) 6, - | 7, 7,_ 6,_ 5, ( 1_ 2_ ) | 3 3_ 4_ 5 - |","lyric":"愿耶和华赐@福给@你，@愿耶和华永@远保护你，@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"愿在主里相@会再相会，@愿在主里相@会再相会，@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "lyricPrefix": ["1.","2."], "lyricSuffix": ["(赐你平安)","(祝福你们)"], "line": [
+        {"chord":"C@@Am@@@F@@(Dm)@G@@@@@@C@@(F/G) @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"3 3_ 2_ ! 1_ 1_ ! 2_ 3_ | 4 ( 4_ 3_ ) ( 6, 2 ) | 7, 7,_ 6,_ ! 5,_ 6,_ ! 6,_ 7,_ | 1 - - - ||","lyric":"愿耶和华祂的脸光照@你，@愿耶和华赐你平安。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","lyric2":"愿主的爱永远在你心@怀，@愿神永远祝福你们。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"C@@C/E@@@F@@@G@@@@@@C@@@(F/G) @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5 5_ 5_ ! ( 5_ 3_ ) ! ( 5_ 1'_ ) | 1'· 7_ 6 - | 7 7_ 7_ ! ( 7_ 6_ ) ! ( 5_ 2_ ) | 3 3_ 4_ 5 - |","lyric":"愿耶和华@赐@福给你，@愿耶和华@永@远保护你，@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]},
+      { "b": true, "line": [
+        {"chord":"C@@C/E@@@F@@(D/F#)@G@@G7@@@C@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @","n":"5 5_ 5_ ! 5_ 3_ ! 5_ 1'_ | 1' ( 1'_ 7_ ) ( 6 1' ) | 2' 2'_ 1'_ ! 7_ 7_ ! 6_ 7_ | 1' - - - ||/","lyric":"愿耶和华祂的脸光照@你，@愿耶和华赐你平安。@@@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"Intro","sec":0,"line":0,"x":0.04,"dy":-2},
+  {"label":"Verse","sec":0,"line":1,"x":0.04,"dy":-2},
+  {"label":"Chorus","sec":0,"line":3,"x":-0.0007,"dy":-22}
+]
+}
