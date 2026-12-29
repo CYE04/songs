@@ -1,0 +1,80 @@
+{
+  "version": "1",
+  "created": "YuEn",
+  "createdTime": "2026-12-29 18:10:22",
+  "id": "nixinshiguangda",
+  "title": "祢信实广大",
+  "titleEn": "Great Is Thy Faithfulness",
+  "artist": "诗歌本",
+  "sub": "【传统圣诗】",
+  "lyricist": "Thomas O. Chisholm (1866-1960)",
+  "composer": "William M. Runyan (1870-1957)",
+  "origKey": "Eb",
+  "timeSign": "3/4",
+  "bpm": 92,
+  "mp3": "/upload/nixinshiguangda.mp3",
+  "cover": "https://cecpadua.github.io/resouces/covers/hongbenben.jpg",
+  "lrc": "https://cecpadua.github.io/resouces/lyrics/nixinshiguangda.lrc",
+  "youtube": "https://youtu.be/84jhYT7iVbc?si=YVWfB20RsyLlnQ_c",
+  "scoreImg": "https://cecpadua.github.io/resouces/scoreIMG/nixinshiguangdaEb.jpg",
+  "align": "strict",
+  "sections": [
+  {
+    "name": "祢信实广大",
+    "lines": [
+      { "b": true, "barNo": 1, "parts": [
+        {"part":"S","chord":"Eb@Eb+ Abmaj7 Fm6/Ab@Bb7 Ab/Bb Bb7 Ab/Eb Eb@ @ @ @ @ @","n":"3 3 3 | 3· 2_ 2 | 4 4 4 | 4 3 - |"},
+        {"part":"A","lyricPrefix":["1.","2.","3."],"n":"1 1 1 | 1· 7,_ 7, | 7, 1 2 | 1 1 - |","lyric":"祢信实何广大我神我天父，@ @ @ @ @ @ @ @ @ @ @ @","lyric2":"春夏秋冬四季有栽种收成，@ @ @ @ @ @ @ @ @ @ @ @","lyric3":"罪孽都赦免，有平安在心内，@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"part":"T","n":"5 5 #5 | 6· 6_ 6 | 5 6 7 | 6 5 - |"},
+        {"part":"B","n":"1 1 1 | 4,· 4,_ 4, | 5, 5, 5, | 1 1 - |"}
+      ]},
+      { "b": true, "barNo": 5, "parts": [
+        {"part":"S","chord":"Fm7/Ab Bb7/Ab Fm7/Ab Eb/G Bb7/F Eb F/C C7 F7 Bb@@ @ @","n":"6 7 6 | 5· 4_ 3 | 2 3 #4 | 5 - - |"},
+        {"part":"A","lyricPrefix":["1.","2.","3."],"n":"2 2 2 | 1· 2_ 1 | 2 #1 1 | 7, - - |","lyric":"全无转动影儿藏在祢心，@@ @ @ @ @ @ @ @ @ @ @ @","lyric2":"日月星辰时刻循转不止，@@ @ @ @ @ @ @ @ @ @ @ @","lyric3":"神亲自引导如天堂之乐，@@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"part":"T","n":"4 5 4 | 5· 5_ 5 | #4 5 6 | 5 - - |"},
+        {"part":"B","n":"4 4 4 | 3· 2_ 1 | 6, 6, 2 | 5, - - |"}
+      ]},
+      { "b": true, "barNo": 9, "parts": [
+        {"part":"S","chord":"Bb7@@Eb@Abmaj7/Eb Eb Fm Eb/G Abmaj7 Fm6/Ab@ @ @ @ @ @ @","n":"5 6 7 | 1'· 7_ 6 | 5 4 3 | 3 2 - |"},
+        {"part":"A","lyricPrefix":["1.","2.","3."],"n":"4 4 4 | 3· 5_ 4 | 3 2 1 | 1 7, - |","lyric":"祢不改变祢慈爱永不转移，@ @ @ @ @ @ @ @ @ @ @ @","lyric2":"宇宙万物都为造物主见证，@ @ @ @ @ @ @ @ @ @ @ @","lyric3":"力量为今日，大盼望为将来，@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"part":"T","n":"7 7 5 | 5· 6_ 7 | 1' 6 5 | 6 6 - |"},
+        {"part":"B","n":"5 5 5 | 1· 1_ 1 | 1 2 3 | 4 4 - |"}
+      ]},
+      { "b": true, "barNo": 13, "parts": [
+        {"part":"S","chord":"Adim7@@Eb/Bb@@Eb/Bb@Bb7 Eb@@ @ @ @ @ @ @ @ @ @ @","n":"6 7 1' | 1'· 5_ 5 | 3 3 2 | 1 - - ||"},
+        {"part":"A","lyricPrefix":["1.","2.","3."],"n":"#2 #2 #2 | 3· 3_ 3 | 1 7, 5, | 5, - - ||","lyric":"无始无终的神施恩不尽。@@ @ @ @ @ @ @ @ @ @ @ @","lyric2":"述说天父莫大信实仁慈。@@ @ @ @ @ @ @ @ @ @ @ @","lyric3":"全赐给我另有万福备妥。@@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"part":"T","n":"1' 7 6 | 5· 1'_ 1' | 5 5 4 | 3 - - ||"},
+        {"part":"B","n":"#4 #4 #4 | 5· 5_ 5 | 5 5, 5, | 1 - - ||"}
+      ]},
+      { "b": true, "barNo": 17, "parts": [
+        {"part":"S","chord":"Bb@@Ab/Eb Eb@@C7@@Bbm/F Fm@@ @ @ @ @ @ @ @ @ @ @ @","n":"5 5 2 | 4·_ 3__ 3 - | 6 6 3 | 5·_ 4__ 4 - |"},
+        {"part":"A","n":"7, 7, 7, | 2·_ 1__ 1 - | #1 #1 #1 | 2·_ 2__ 2 - |","lyric":"祢信实何广大，@祢信实何广大，@ @ @ @ @ @ @ @ @ @ @ @ @ @"},
+        {"part":"T","n":"2 2 5 | 6·_ 5__ 5 - | 5 3 6 | b7·_ 6__ 6 - |"},
+        {"part":"B","n":"5, 5, 5, | 1·_ 1__ 1· b7,_ | 6, 6, 6, | 2·_ 2__ 2· 7,_ |"}
+      ]},
+      { "b": true, "barNo": 21, "parts": [
+        {"part":"S","chord":"Bb7@@Eb@Ebm6 Bb/F Eb/F F7 Bb@@ @ @ @ @ @ @ @","n":"5 6 7 | 1' 5 6 | 7 1' 6 | 5 - - |"},
+        {"part":"A","n":"4 4 4 | 3 3 b3 | 2 3 1 | 7, - - |","lyric":"清晨复清晨，主爱日更新，@@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"part":"T","n":"7 7 5 | 5 5 5 | 5 5 #4 | 5 - - |"},
+        {"part":"B","n":"5, 5, 5, | 1 1 1 | 2 2 2 | 5, - - |"}
+      ]},
+      { "b": true, "barNo": 25, "parts": [
+        {"part":"S","chord":"Bb7@@Eb@Abmaj7/Eb Eb Fm Eb/G Abmaj7 Fm6/Ab@ @ @ @ @ @ @","n":"5 6 7 | 1'· 7_ 6 | 5 4 3 | 3 2 - |"},
+        {"part":"A","n":"4 4 4 | 3· 5_ 4 | 3 2 1 | 1 7, - |","lyric":"我所需要，祢慈手丰富预备，@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"part":"T","n":"7 7 5 | 5· 6_ 7 | 1' 6 5 | 6 6 - |"},
+        {"part":"B","n":"5 5 5 | 1· 1_ 1 | 1 2 3 | 4 4 - |"}
+      ]},
+      { "b": true, "barNo": 29, "parts": [
+        {"part":"S","chord":"Adim7@@Eb/Bb@@Eb/Bb Bb7@Eb@@ @ @ @ @ @ @ @ @ @ @","n":"6 7 1' | 1'· 5_ 5^ | 3 4 7, | 1 - - ||/"},
+        {"part":"A","n":"#2 #2 #2 | 3· 3_ 3^ | 1 7, 5, | 5, - - ||/","lyric":"祢信实何广大，显在我身。@@ @ @ @ @ @ @ @ @ @ @ @"},
+        {"part":"T","n":"1' 7 6 | 5· 1'_ 1'^ | 5 2 4 | 3 - - ||/"},
+        {"part":"B","n":"#4 #4 #4 | 5· 5_ 5^ | 5, 5, 5, | 1 - - ||/"}
+      ]}
+    ]
+  }
+],
+  "sectionLabels": [
+  {"label":"Verse","sec":0,"line":0,"x":0.04,"dy":-2},
+  {"label":"Chorus","sec":0,"line":4,"x":0.04,"dy":-2}
+]
+}
